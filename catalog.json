@@ -89,29 +89,6 @@
    ]
   },
   {
-   "id": "cocotama-ar",
-   "title": "كوكوتاما",
-   "lang": "ar",
-   "poster": "https://i.ytimg.com/vi/s6it1VW8aBk/hqdefault.jpg",
-   "backdrop": "https://i.ytimg.com/vi/s6it1VW8aBk/hqdefault.jpg",
-   "thumb": "https://i.ytimg.com/vi/s6it1VW8aBk/hqdefault.jpg",
-   "age": "5+",
-   "dubbed": true,
-   "status": "مستمر",
-   "year": "",
-   "genre": "أنمي أطفال مدبلج عربي",
-   "desc": "حلقات كاملة بث مباشر من سبيستون الرسمية.",
-   "episodes": [
-    {
-     "n": 1,
-     "title": "حلقات كاملة",
-     "duration": "",
-     "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=s6it1VW8aBk"
-    }
-   ]
-  },
-  {
    "id": "oomka-ar",
    "title": "أومكا وأنا",
    "lang": "ar",
@@ -1178,7 +1155,813 @@
      "url": "https://www.youtube.com/watch?v=iPwXRMCUeL0"
     }
    ]
+  },
+  {
+   "id": "heidi-ar",
+   "title": "هايدي",
+   "poster": "https://i.ytimg.com/vi/UGi30dXPExU/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/UGi30dXPExU/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/UGi30dXPExU/hqdefault.jpg",
+   "age": "+3",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "مغامرات عائلية مدبلج عربي",
+   "desc": "هايدي في جبال الألب بالعربية من قناة Studio100 KIDS عربي الرسمية.",
+   "lang": "ar",
+   "episodes": [
+    {
+     "n": 6,
+     "title": "نهاية الصيف",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UGi30dXPExU"
+    },
+    {
+     "n": 10,
+     "title": "إلى بيت جدة بيتر",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=2ipJksaO_VU"
+    },
+    {
+     "n": 11,
+     "title": "يوم العاصفة الثلجية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xLxHqq7ML_Y"
+    },
+    {
+     "n": 13,
+     "title": "رعد الربيع",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=RJRO8CHSRlM"
+    },
+    {
+     "n": 27,
+     "title": "الجدة الكبيرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ykPtwRqUKyM"
+    },
+    {
+     "n": 28,
+     "title": "نزهة في الغابة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZfBfiTJBkUQ"
+    }
+   ]
+  },
+  {
+   "id": "ninjago-ar",
+   "title": "نينجاغو: نهوض التنانين",
+   "poster": "https://i.ytimg.com/vi/tMHDal6uaqs/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/tMHDal6uaqs/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/tMHDal6uaqs/hqdefault.jpg",
+   "age": "+7",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "أبطال مغامرات مدبلج عربي",
+   "desc": "حلقات كاملة بالعربية من قناة LEGO الرسمية.",
+   "lang": "ar",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الموسم 3 الحلقة 1: المفقود",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=tMHDal6uaqs"
+    },
+    {
+     "n": 10,
+     "title": "الموسم 3 الحلقة 10: التنين المدمر",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UlRj63hYzLg"
+    },
+    {
+     "n": 14,
+     "title": "الموسم 4 الحلقة 14: عدو من الماضي؟!",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=T73S84cbBnA"
+    }
+   ]
+  },
+  {
+   "id": "spongebob-ar",
+   "title": "سبونج بوب",
+   "poster": "https://i.ytimg.com/vi/Bto28NX7Tiw/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/Bto28NX7Tiw/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Bto28NX7Tiw/hqdefault.jpg",
+   "age": "+6",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "كوميدي مدبلج عربي",
+   "desc": "تجميعات رسمية طويلة من Nickelodeon Arabia (ليست حلقات مفردة).",
+   "lang": "ar",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "تجميعة: كل حلقات الموسم الثاني",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Bto28NX7Tiw"
+    },
+    {
+     "n": 2,
+     "title": "تجميعة: 4 ساعات من سبونج بوب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=plAB3zF16Pw"
+    },
+    {
+     "n": 3,
+     "title": "تجميعة: ساعة من سبونج بوب وبسيط كجيران مزعجين",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=jZCuksPL9F0"
+    },
+    {
+     "n": 4,
+     "title": "تجميعة: لحظات سبونج بوب التي لا تقدَم",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zzPjzi_OrNA"
+    }
+   ]
+  },
+  {
+   "id": "tmnt-ar",
+   "title": "سلاحف النينجا",
+   "poster": "https://i.ytimg.com/vi/nYyk2Fu60bY/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/nYyk2Fu60bY/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/nYyk2Fu60bY/hqdefault.jpg",
+   "age": "+7",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "أبطال مغامرات مدبلج عربي",
+   "desc": "تجميعات رسمية من Nickelodeon Arabia لسلسلة 2012 (ماراثونات حلقات كاملة ولحظات).",
+   "lang": "ar",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "ماراثون: كل حلقات الموسم الأول الكاملة (2012)",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=nYyk2Fu60bY"
+    },
+    {
+     "n": 2,
+     "title": "تجميعة: 60 دقيقة من الموسم الأول",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xp3DI9IoBU4"
+    },
+    {
+     "n": 3,
+     "title": "تجميعة: 90 دقيقة من أكثر اللحظات إثارة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=T3ApPEp9Yvg"
+    },
+    {
+     "n": 4,
+     "title": "تجميعة: سلاحف النينجا دون توقف 50 دقيقة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=91JT9E_5z0E"
+    }
+   ]
+  },
+  {
+   "id": "dora-ar",
+   "title": "دورا المستكشفة",
+   "poster": "https://i.ytimg.com/vi/ZaPbKdzYXG0/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/ZaPbKdzYXG0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/ZaPbKdzYXG0/hqdefault.jpg",
+   "age": "+3",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "تعليمي مغامرات مدبلج عربي",
+   "desc": "تجميعات حلقات كاملة رسمية من Nick Jr. Arabia.",
+   "lang": "ar",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "تجميعة: حلقات القصص الخرافية الكاملة - ساعتان",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZaPbKdzYXG0"
+    },
+    {
+     "n": 2,
+     "title": "تجميعة: أفضل لحظات الموسمين 7 و8 - 240 دقيقة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4P6Bs3U0FkQ"
+    },
+    {
+     "n": 3,
+     "title": "تجميعة: دورا ودييغو مغامرة أبناء العم - 240 دقيقة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=nZ5D_E7QhlY"
+    },
+    {
+     "n": 4,
+     "title": "تجميعة: دورا تحتفل بالمعلمين - 240 دقيقة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UpIEqVZnJiI"
+    }
+   ]
+  },
+  {
+   "id": "blaze-ar",
+   "title": "بلايز والشاحنات العملاقة",
+   "poster": "https://i.ytimg.com/vi/lEnGOF-TwSw/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/lEnGOF-TwSw/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/lEnGOF-TwSw/hqdefault.jpg",
+   "age": "+3",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "تعليمي مغامرات مدبلج عربي",
+   "desc": "حلقات وتجميعات رسمية من Nick Jr. Arabia؛ العلم والسباقات مع بلايز وAJ.",
+   "lang": "ar",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "بلايز وسباق إطار القوة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lEnGOF-TwSw"
+    },
+    {
+     "n": 2,
+     "title": "عملية إنقاذ شاحنة قطر بلايز",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_8u3s45PaMk"
+    },
+    {
+     "n": 3,
+     "title": "بلايز لديه إطارات زلقة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=tr5iVRJ2WhA"
+    },
+    {
+     "n": 4,
+     "title": "تجميعة: 4 ساعات من أفضل التحولات ومهمات الإنقاذ",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UsEYU7BDbhA"
+    }
+   ]
+  },
+  {
+   "id": "oggy-fr",
+   "title": "Oggy et les Cafards",
+   "poster": "https://i.ytimg.com/vi/_MGYbvb7xPo/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/_MGYbvb7xPo/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/_MGYbvb7xPo/hqdefault.jpg",
+   "age": "+6",
+   "dubbed": false,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "كوميدي en français",
+   "desc": "Épisodes complets officiels Xilam en français.",
+   "lang": "fr",
+   "episodes": [
+    {
+     "n": 40,
+     "title": "S04E40 Le chat miaule et la caravane passe",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_MGYbvb7xPo"
+    },
+    {
+     "n": 6,
+     "title": "S03E06 Le gros bleu",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=FnGG0UvpXzg"
+    },
+    {
+     "n": 23,
+     "title": "S03E23 La guerre du mini golf",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=WoUEbrcymkw"
+    },
+    {
+     "n": 26,
+     "title": "S04E26 Oggy champion de sport",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=z1I7nBwa9z4"
+    },
+    {
+     "n": 38,
+     "title": "S04E38 Un tramway nommé délire",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=d8ILavpsZs0"
+    }
+   ]
+  },
+  {
+   "id": "sisters-fr",
+   "title": "Les Sisters",
+   "poster": "https://i.ytimg.com/vi/Fjex_Ob2af0/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/Fjex_Ob2af0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Fjex_Ob2af0/hqdefault.jpg",
+   "age": "+7",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "كوميدي en français",
+   "desc": "Épisodes entiers officiels CANAL+ Kids et Gulli.",
+   "lang": "fr",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "Sisters contre parents",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Fjex_Ob2af0"
+    },
+    {
+     "n": 2,
+     "title": "Adopte une Sister.com",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yddImJgbGMo"
+    },
+    {
+     "n": 44,
+     "title": "S1E44 Jeu, set et match",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Wu9GaBUa2rk"
+    },
+    {
+     "n": 12,
+     "title": "S4E12 Rhume fiction",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=KYxaJtpekyQ"
+    }
+   ]
+  },
+  {
+   "id": "zigsharko-fr",
+   "title": "Zig et Sharko",
+   "poster": "https://i.ytimg.com/vi/8QzGeVzvt_4/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/8QzGeVzvt_4/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/8QzGeVzvt_4/hqdefault.jpg",
+   "age": "+6",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "كوميدي مغامرات en français",
+   "desc": "Épisodes entiers officiels Gulli/M6+ en français.",
+   "lang": "fr",
+   "episodes": [
+    {
+     "n": 19,
+     "title": "S1E19 La fureur de la hyène",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=8QzGeVzvt_4"
+    },
+    {
+     "n": 20,
+     "title": "S1E20 Un caractère volcanique",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=RJGFD6xkQ2k"
+    },
+    {
+     "n": 23,
+     "title": "S1E23 Gonflé",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=wwOCZUvO1ag"
+    },
+    {
+     "n": 24,
+     "title": "S1E24 Brique à brac",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Z2aeloxiG1k"
+    },
+    {
+     "n": 25,
+     "title": "S1E25 Alerte à la sirène",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JLRredadbco"
+    },
+    {
+     "n": 27,
+     "title": "S1E27 Le tour de l'île",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NxF2l5Y7jsY"
+    }
+   ]
+  },
+  {
+   "id": "lapins-fr",
+   "title": "Les Lapins Crétins Invasion",
+   "poster": "https://i.ytimg.com/vi/e7NsHK46Ngo/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/e7NsHK46Ngo/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/e7NsHK46Ngo/hqdefault.jpg",
+   "age": "+6",
+   "dubbed": false,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "كوميدي en français",
+   "desc": "Compilations officielles d'épisodes complets (chaîne officielle Lapins Crétins).",
+   "lang": "fr",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "Compilation: Dune, sable et chasse au trésor",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=e7NsHK46Ngo"
+    },
+    {
+     "n": 2,
+     "title": "Compilation: Qui est le nouveau super-héros masqué ?",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=EaVB_mpUt9Q"
+    },
+    {
+     "n": 3,
+     "title": "Compilation: Sauvons le monde ! 90mn",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ATPlEhto8Hc"
+    },
+    {
+     "n": 4,
+     "title": "Compilation: Les lapins font encore des bêtises",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=cKm0JJie9gM"
+    }
+   ]
+  },
+  {
+   "id": "simon-fr",
+   "title": "Simon Super Lapin",
+   "poster": "https://i.ytimg.com/vi/_U6j71B1Xf4/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/_U6j71B1Xf4/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/_U6j71B1Xf4/hqdefault.jpg",
+   "age": "+3",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "تعليمي كوميدي en français",
+   "desc": "Épisodes complets officiels (chaîne Simon Superlapin, France Télévisions).",
+   "lang": "fr",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "S3 Coco le perroquet",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_U6j71B1Xf4"
+    },
+    {
+     "n": 2,
+     "title": "S3 Tous en vélos",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Sb7hLNHwVHo"
+    },
+    {
+     "n": 3,
+     "title": "S3 Chut, il faut faire dodo",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=DyJpJS4Tvwg"
+    }
+   ]
+  },
+  {
+   "id": "petitours-fr",
+   "title": "Petit Ours Brun",
+   "poster": "https://i.ytimg.com/vi/sXm3-Eg0_ng/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/sXm3-Eg0_ng/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/sXm3-Eg0_ng/hqdefault.jpg",
+   "age": "+3",
+   "dubbed": false,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "تعليمي en français",
+   "desc": "Compilations officielles d'épisodes complets (Bayard / France TV).",
+   "lang": "fr",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "Compilation: 2H d'épisodes complets",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=sXm3-Eg0_ng"
+    },
+    {
+     "n": 2,
+     "title": "Compilation: Épisodes complets pour enfants",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zacMBtftfr8"
+    },
+    {
+     "n": 3,
+     "title": "Compilation: Intégrale 2h30 de tous les épisodes",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=5ZeilD1blQM"
+    },
+    {
+     "n": 4,
+     "title": "Compilation: 20min, 7 épisodes #7",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=RfcUqVkiRhM"
+    }
+   ]
+  },
+  {
+   "id": "shaun-en",
+   "title": "Shaun the Sheep",
+   "poster": "https://i.ytimg.com/vi/bppulSQPyzw/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/bppulSQPyzw/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/bppulSQPyzw/hqdefault.jpg",
+   "age": "+3",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "كوميدي in English",
+   "desc": "Official Aardman compilations of full episodes in English.",
+   "lang": "en",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "Compilation: Food & Giant Sheep (full episodes)",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=bppulSQPyzw"
+    },
+    {
+     "n": 2,
+     "title": "Compilation: The Angry Bull [1 hour]",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hKVDO0iMdRM"
+    },
+    {
+     "n": 3,
+     "title": "Compilation: The Bull, Picnics, Memories, Film Night",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=w2fkNtyh6qA"
+    },
+    {
+     "n": 4,
+     "title": "Compilation: Party Animals [1 hour]",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=9Xep24-m6hs"
+    }
+   ]
+  },
+  {
+   "id": "mlp-en",
+   "title": "My Little Pony",
+   "poster": "https://i.ytimg.com/vi/nnkZ8q2o5xQ/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/nnkZ8q2o5xQ/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/nnkZ8q2o5xQ/hqdefault.jpg",
+   "age": "+3",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "مغامرات كوميدي in English",
+   "desc": "Full episodes from the official My Little Pony (Hasbro) channel.",
+   "lang": "en",
+   "episodes": [
+    {
+     "n": 5,
+     "title": "S3E5 Magic Duel",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=nnkZ8q2o5xQ"
+    },
+    {
+     "n": 6,
+     "title": "S3E6 Sleepless in Ponyville",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Dk_flBmsAuM"
+    },
+    {
+     "n": 7,
+     "title": "S3E7 Wonderbolts Academy",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=jgpCROUtbSo"
+    },
+    {
+     "n": 8,
+     "title": "S3E8 Just for Sidekicks",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=0kNZrECodJg"
+    }
+   ]
+  },
+  {
+   "id": "transformers-en",
+   "title": "Transformers: EarthSpark",
+   "poster": "https://i.ytimg.com/vi/nOWawqOMa-M/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/nOWawqOMa-M/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/nOWawqOMa-M/hqdefault.jpg",
+   "age": "+7",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "أبطال مغامرات in English",
+   "desc": "Full episodes from Transformers Official (Hasbro).",
+   "lang": "en",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "S01E01 Full Episode",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=nOWawqOMa-M"
+    },
+    {
+     "n": 3,
+     "title": "S01E03 Full Episode",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZcOQg-zGbNM"
+    },
+    {
+     "n": 4,
+     "title": "S01E04 Full Episode",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=08kQlhPZeQ8"
+    },
+    {
+     "n": 5,
+     "title": "S01E05 Full Episode",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=HTZuv7JKz4I"
+    }
+   ]
+  },
+  {
+   "id": "hellokitty-en",
+   "title": "Hello Kitty: Super Style!",
+   "poster": "https://i.ytimg.com/vi/qjHJKJEo2X4/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/qjHJKJEo2X4/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/qjHJKJEo2X4/hqdefault.jpg",
+   "age": "+3",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "مغامرات كوميدي in English",
+   "desc": "Full episodes from the official Hello Kitty: Super Style! / Amazon Kids+ channels (Sanrio).",
+   "lang": "en",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "P.I.'s Thinking Cap - Full Episode",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=qjHJKJEo2X4"
+    },
+    {
+     "n": 2,
+     "title": "The Secret Ingredient - Full Episode",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=CflhooMe8hI"
+    },
+    {
+     "n": 3,
+     "title": "The Charmed Bracelet - Full Episode",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PKWqTBWei08"
+    },
+    {
+     "n": 4,
+     "title": "A Berry Long Wait - Full Episode",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=iuNx5heMy7Q"
+    }
+   ]
+  },
+  {
+   "id": "pocoyo-en",
+   "title": "Pocoyo",
+   "poster": "https://i.ytimg.com/vi/s04El0wKsfg/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/s04El0wKsfg/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/s04El0wKsfg/hqdefault.jpg",
+   "age": "+3",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "تعليمي كوميدي in English",
+   "desc": "Official Pocoyo English compilations of full episodes.",
+   "lang": "en",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "Compilation: Presents in Christmas [91 min]",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=s04El0wKsfg"
+    },
+    {
+     "n": 2,
+     "title": "Compilation: Nina's Christmas [130 minutes]",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Te4ET2LuJEg"
+    },
+    {
+     "n": 3,
+     "title": "Compilation: Elly's incredible Pink Perfume",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lRAdnYtaRw8"
+    }
+   ]
+  },
+  {
+   "id": "numberblocks-en",
+   "title": "Numberblocks",
+   "poster": "https://i.ytimg.com/vi/IqkSbJqplpg/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/IqkSbJqplpg/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/IqkSbJqplpg/hqdefault.jpg",
+   "age": "+3",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "تعليمي in English",
+   "desc": "Full episodes from the official Numberblocks channel (CBeebies).",
+   "lang": "en",
+   "episodes": [
+    {
+     "n": 5,
+     "title": "S1E5 One, Two, Three",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=IqkSbJqplpg"
+    },
+    {
+     "n": 10,
+     "title": "S1E10 How to Count",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Ap5kgJ-bpEQ"
+    },
+    {
+     "n": 1,
+     "title": "S7E1 Grid Unlocked",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=5ghkoxROcso"
+    },
+    {
+     "n": 15,
+     "title": "S7E15 Space Division",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=S5zjj8FWW04"
+    }
+   ]
   }
  ],
- "version": 2
+ "version": 4
 }
