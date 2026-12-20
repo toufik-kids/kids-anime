@@ -1,0 +1,403 @@
+{
+ "series": [
+  {
+   "id": "beyblade-x-ar",
+   "title": "بي بليد إكس",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/mLruvpW12cA/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/mLruvpW12cA/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/mLruvpW12cA/hqdefault.jpg",
+   "age": "7+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "أنمي نزالات مدبلج عربي",
+   "desc": "نزالات البلابل في البرج X، مدبلج بالعربية من قناة سبيستون الرسمية.",
+   "episodes": [
+    {
+     "n": 2,
+     "title": "الحلقة 2",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mLruvpW12cA"
+    },
+    {
+     "n": 27,
+     "title": "الحلقة 27",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZU22DH6jEWY"
+    },
+    {
+     "n": 30,
+     "title": "الحلقة 30",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-1yeSzEfPrc"
+    },
+    {
+     "n": 33,
+     "title": "الحلقة 33",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UYDxcdxlZII"
+    },
+    {
+     "n": 41,
+     "title": "الحلقة 41",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=sLAd7Hg0e7g"
+    },
+    {
+     "n": 46,
+     "title": "الحلقة 46",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=HWb3ALfEcd4"
+    },
+    {
+     "n": 50,
+     "title": "الحلقة 50",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Almv7mv67vU"
+    }
+   ]
+  },
+  {
+   "id": "adventure-palace-ar",
+   "title": "قصر المغامرات",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/sfuLzta9UQw/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/sfuLzta9UQw/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/sfuLzta9UQw/hqdefault.jpg",
+   "age": "6+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "مغامرات مدبلج عربي",
+   "desc": "مغامرات داخل قصر مليء بالألغاز، من سبيستون الرسمية.",
+   "episodes": [
+    {
+     "n": 4,
+     "title": "الجزء 6 - الحلقة 4",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=sfuLzta9UQw"
+    }
+   ]
+  },
+  {
+   "id": "cocotama-ar",
+   "title": "كوكوتاما",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/s6it1VW8aBk/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/s6it1VW8aBk/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/s6it1VW8aBk/hqdefault.jpg",
+   "age": "5+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "أنمي أطفال مدبلج عربي",
+   "desc": "حلقات كاملة بث مباشر من سبيستون الرسمية.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "حلقات كاملة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=s6it1VW8aBk"
+    }
+   ]
+  },
+  {
+   "id": "oomka-ar",
+   "title": "أومكا وأنا",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/8x_WBBLKrcE/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/8x_WBBLKrcE/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/8x_WBBLKrcE/hqdefault.jpg",
+   "age": "4+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "كرتون أطفال عربي",
+   "desc": "مغامرات أومكا اللطيفة للصغار، من سبيستون الرسمية.",
+   "episodes": [
+    {
+     "n": 42,
+     "title": "الحلقة 42",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=8x_WBBLKrcE"
+    },
+    {
+     "n": 44,
+     "title": "الحلقة 44",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=fZOe1iHMIJw"
+    },
+    {
+     "n": 48,
+     "title": "الحلقة 48",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mWVrsJ6-SQc"
+    }
+   ]
+  },
+  {
+   "id": "honey-hills-ar",
+   "title": "أسرار تلال العسل",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/fdoE3FrGnjw/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/fdoE3FrGnjw/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/fdoE3FrGnjw/hqdefault.jpg",
+   "age": "6+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "مغامرات عربي",
+   "desc": "ألغاز ومغامرات في تلال العسل، من سبيستون الرسمية.",
+   "episodes": [
+    {
+     "n": 35,
+     "title": "الحلقة 35",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=fdoE3FrGnjw"
+    }
+   ]
+  },
+  {
+   "id": "beyblade-fr",
+   "title": "Beyblade Burst",
+   "lang": "fr",
+   "poster": "https://i.ytimg.com/vi/xSFhcHHM_Jc/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/xSFhcHHM_Jc/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/xSFhcHHM_Jc/hqdefault.jpg",
+   "age": "7+",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "Anime en français",
+   "desc": "Épisodes complets en français, chaîne officielle Beyblade.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "Turbo Ép.1-2",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xSFhcHHM_Jc"
+    },
+    {
+     "n": 11,
+     "title": "Ép.11-12",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gihDb-vvFMw"
+    },
+    {
+     "n": 17,
+     "title": "Ép.17-18",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Lq4MZCOpbLU"
+    },
+    {
+     "n": 15,
+     "title": "Rise Ép.15-16",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Z3wtrgLnaXA"
+    },
+    {
+     "n": 23,
+     "title": "Surge Ép.23-24",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mtAXALsRcOg"
+    }
+   ]
+  },
+  {
+   "id": "pokemon-fr",
+   "title": "Pokémon",
+   "lang": "fr",
+   "poster": "https://i.ytimg.com/vi/4uZIuAdQ1iM/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/4uZIuAdQ1iM/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/4uZIuAdQ1iM/hqdefault.jpg",
+   "age": "7+",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "Anime en français",
+   "desc": "Extraits officiels en français, chaîne Pokémon France.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "Pikachu vs Raichu",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4uZIuAdQ1iM"
+    },
+    {
+     "n": 2,
+     "title": "Un paradis pour les Pikachu",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=DsgQ_C71-qU"
+    },
+    {
+     "n": 3,
+     "title": "Togepi éclot",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=VIxwBUk1H_o"
+    },
+    {
+     "n": 4,
+     "title": "Au revoir, Pikachu",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=WckXxjwokeo"
+    },
+    {
+     "n": 5,
+     "title": "Un ciel rempli de Prismillon",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=EEsLIl1VhR0"
+    }
+   ]
+  },
+  {
+   "id": "peppa-fr",
+   "title": "Peppa Pig",
+   "lang": "fr",
+   "poster": "https://i.ytimg.com/vi/jPHziKNfr_k/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/jPHziKNfr_k/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/jPHziKNfr_k/hqdefault.jpg",
+   "age": "3+",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "Dessin animé en français",
+   "desc": "Épisodes complets en français, chaîne officielle Peppa Pig.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "Peppa rencontre Lotte Lama",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=jPHziKNfr_k"
+    },
+    {
+     "n": 2,
+     "title": "Le camion de glaces",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=IeYBf05BkPw"
+    },
+    {
+     "n": 3,
+     "title": "Peppa papillon",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3NouuhGKxW4"
+    }
+   ]
+  },
+  {
+   "id": "pokemon-en",
+   "title": "Pokémon",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/FZmNyH2Jzeo/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/FZmNyH2Jzeo/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/FZmNyH2Jzeo/hqdefault.jpg",
+   "age": "7+",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "Anime in English",
+   "desc": "Full episodes in English, Official Pokémon TV channel.",
+   "episodes": [
+    {
+     "n": 30,
+     "title": "S10 E30 Some Enchanted Sweetening",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=FZmNyH2Jzeo"
+    },
+    {
+     "n": 52,
+     "title": "S1 E52 The Breeding Center Secret",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=uLJCo0ly_Rc"
+    },
+    {
+     "n": 47,
+     "title": "S11 E47 A Trainer and Child Reunion",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=MrCzp2TBgMg"
+    },
+    {
+     "n": 19,
+     "title": "S10 E19 Twice Smitten, Once Shy",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JYUAHcGCqvs"
+    },
+    {
+     "n": 15,
+     "title": "S10 E15 Shapes Of Things To Come",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=cp03vMTKxC0"
+    }
+   ]
+  },
+  {
+   "id": "beyblade-en",
+   "title": "Beyblade Burst",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/-cEjKWsdeZw/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/-cEjKWsdeZw/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/-cEjKWsdeZw/hqdefault.jpg",
+   "age": "7+",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "Anime in English",
+   "desc": "Complete episodes in English, official Beyblade channel.",
+   "episodes": [
+    {
+     "n": 23,
+     "title": "Ep.23-24",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-cEjKWsdeZw"
+    },
+    {
+     "n": 26,
+     "title": "Ep.26-27",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=pIlMce7-IF0"
+    },
+    {
+     "n": 15,
+     "title": "Classic Ep.15-16",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=j-pYrzGapyg"
+    }
+   ]
+  }
+ ],
+ "version": 1
+}
