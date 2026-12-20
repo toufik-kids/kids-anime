@@ -1961,7 +1961,283 @@
      "url": "https://www.youtube.com/watch?v=S5zjj8FWW04"
     }
    ]
+  },
+  {
+   "id": "atfal-mawaheb-live",
+   "title": "أطفال ومواهب",
+   "poster": "p1.jpg",
+   "backdrop": "p1.jpg",
+   "thumb": "p1.jpg",
+   "age": "+3",
+   "dubbed": true,
+   "status": "مباشر",
+   "year": "",
+   "genre": "بث مباشر عربي أناشيد وبرامج أطفال",
+   "desc": "قناة سعودية للأطفال: أناشيد وبرامج ترفيهية وتعليمية على مدار الساعة.",
+   "lang": "ar",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "بث مباشر الآن",
+     "duration": "LIVE",
+     "type": "hls",
+     "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "mrbean-fr-live",
+   "title": "Mr Bean Animated FR",
+   "poster": "p1.jpg",
+   "backdrop": "p1.jpg",
+   "thumb": "p1.jpg",
+   "age": "+6",
+   "dubbed": false,
+   "status": "مباشر",
+   "year": "",
+   "genre": "بث مباشر كوميدي en français",
+   "desc": "حلقات مستر بين الكرتونية بالفرنسية على مدار الساعة.",
+   "lang": "fr",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "بث مباشر الآن",
+     "duration": "LIVE",
+     "type": "hls",
+     "url": "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "kika-live",
+   "title": "KiKA",
+   "poster": "p1.jpg",
+   "backdrop": "p1.jpg",
+   "thumb": "p1.jpg",
+   "age": "+3",
+   "dubbed": false,
+   "status": "مباشر",
+   "year": "",
+   "genre": "بث مباشر أطفال بالألمانية",
+   "desc": "قناة الأطفال العامة الألمانية ARD/ZDF، نسخة البث العالمية.",
+   "lang": "de",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "بث مباشر الآن",
+     "duration": "LIVE",
+     "type": "hls",
+     "url": "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "pbs-kids-live",
+   "title": "PBS Kids",
+   "poster": "p1.jpg",
+   "backdrop": "p1.jpg",
+   "thumb": "p1.jpg",
+   "age": "+3",
+   "dubbed": false,
+   "status": "مباشر",
+   "year": "",
+   "genre": "بث مباشر تعليمي in English",
+   "desc": "قناة الأطفال التعليمية الأمريكية العامة.",
+   "lang": "en",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "بث مباشر الآن",
+     "duration": "LIVE",
+     "type": "hls",
+     "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "babyfirst-live",
+   "title": "BabyFirst",
+   "poster": "p1.jpg",
+   "backdrop": "p1.jpg",
+   "thumb": "p1.jpg",
+   "age": "+0",
+   "dubbed": false,
+   "status": "مباشر",
+   "year": "",
+   "genre": "بث مباشر للرضع والصغار in English",
+   "desc": "محتوى هادئ وتعليمي للرضع والأطفال حتى 3 سنوات.",
+   "lang": "en",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "بث مباشر الآن",
+     "duration": "LIVE",
+     "type": "hls",
+     "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "babyshark-live",
+   "title": "Baby Shark TV",
+   "poster": "p1.jpg",
+   "backdrop": "p1.jpg",
+   "thumb": "p1.jpg",
+   "age": "+2",
+   "dubbed": false,
+   "status": "مباشر",
+   "year": "",
+   "genre": "بث مباشر أغاني أطفال in English",
+   "desc": "أغاني وحلقات بيبي شارك على مدار الساعة.",
+   "lang": "en",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "بث مباشر الآن",
+     "duration": "LIVE",
+     "type": "hls",
+     "url": "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "supersimple-live",
+   "title": "Super Simple Songs",
+   "poster": "p1.jpg",
+   "backdrop": "p1.jpg",
+   "thumb": "p1.jpg",
+   "age": "+2",
+   "dubbed": false,
+   "status": "مباشر",
+   "year": "",
+   "genre": "بث مباشر تعليمي أغاني in English",
+   "desc": "أغاني تعليمية إنجليزية للصغار: حروف وأرقام وألوان.",
+   "lang": "en",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "بث مباشر الآن",
+     "duration": "LIVE",
+     "type": "hls",
+     "url": "https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "caillou-live",
+   "title": "Caillou",
+   "poster": "p1.jpg",
+   "backdrop": "p1.jpg",
+   "thumb": "p1.jpg",
+   "age": "+3",
+   "dubbed": false,
+   "status": "مباشر",
+   "year": "",
+   "genre": "بث مباشر كرتون صغار in English",
+   "desc": "حلقات كايو على مدار الساعة.",
+   "lang": "en",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "بث مباشر الآن",
+     "duration": "LIVE",
+     "type": "hls",
+     "url": "https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "kartoon-live",
+   "title": "Kartoon Channel!",
+   "poster": "p1.jpg",
+   "backdrop": "p1.jpg",
+   "thumb": "p1.jpg",
+   "age": "+6",
+   "dubbed": false,
+   "status": "مباشر",
+   "year": "",
+   "genre": "بث مباشر كرتون in English",
+   "desc": "قناة كرتون عائلية أمريكية.",
+   "lang": "en",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "بث مباشر الآن",
+     "duration": "LIVE",
+     "type": "hls",
+     "url": "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "metv-toons-live",
+   "title": "MeTV Toons",
+   "poster": "p1.jpg",
+   "backdrop": "p1.jpg",
+   "thumb": "p1.jpg",
+   "age": "+7",
+   "dubbed": false,
+   "status": "مباشر",
+   "year": "",
+   "genre": "بث مباشر كرتون كلاسيكي in English",
+   "desc": "كرتون كلاسيكي أمريكي على مدار الساعة.",
+   "lang": "en",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "بث مباشر الآن",
+     "duration": "LIVE",
+     "type": "hls",
+     "url": "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "tvg-infantil-live",
+   "title": "TVG Infantil",
+   "poster": "p1.jpg",
+   "backdrop": "p1.jpg",
+   "thumb": "p1.jpg",
+   "age": "+3",
+   "dubbed": false,
+   "status": "مباشر",
+   "year": "",
+   "genre": "بث مباشر أطفال بالإسبانية/الغاليسية",
+   "desc": "قناة أطفال التلفزيون العام الغاليسي CRTVG.",
+   "lang": "es",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "بث مباشر الآن",
+     "duration": "LIVE",
+     "type": "hls",
+     "url": "https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "super-it-live",
+   "title": "Super!",
+   "poster": "p1.jpg",
+   "backdrop": "p1.jpg",
+   "thumb": "p1.jpg",
+   "age": "+6",
+   "dubbed": false,
+   "status": "مباشر",
+   "year": "",
+   "genre": "بث مباشر أطفال بالإيطالية",
+   "desc": "قناة الأطفال الإيطالية Super التابعة لمجموعة Mediaset/Paramount.",
+   "lang": "it",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "بث مباشر الآن",
+     "duration": "LIVE",
+     "type": "hls",
+     "url": "https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8"
+    }
+   ]
   }
  ],
- "version": 4
+ "version": 5
 }
