@@ -715,6 +715,13 @@
      "duration": "جديد",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=vy45dznEqoY"
+    },
+    {
+     "n": 38,
+     "title": "BEYBLADE METAL FUSION | Ep.43 The Deck is Stacked",
+     "duration": "جديد",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=f5q-PPemuFk"
     }
    ]
   },
@@ -2582,5 +2589,5 @@
    ]
   }
  ],
- "version": 15
+ "version": 16
 }
