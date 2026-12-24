@@ -813,6 +813,20 @@
      "duration": "جديد",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=8wUxbnEJlHw"
+    },
+    {
+     "n": 40,
+     "title": "Meet the BEYBLADE X GRAND PRIX 2026 Regular Class Champion! 🏆🎉 #BEYBLADEX #BeybladeXGrandPrix",
+     "duration": "جديد",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=58aL5m6ghmU"
+    },
+    {
+     "n": 41,
+     "title": "BEYBLADE X GRAND PRIX FINALS in THAILAND 🇹🇭 | Meet the Open Class Champion! 🏆#BeybladeXGrandPrix",
+     "duration": "جديد",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=KPksaYpFd_o"
     }
    ]
   },
@@ -2680,5 +2694,5 @@
    ]
   }
  ],
- "version": 26
+ "version": 27
 }
