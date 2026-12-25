@@ -841,6 +841,13 @@
      "duration": "جديد",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=KPksaYpFd_o"
+    },
+    {
+     "n": 42,
+     "title": "BEYBLADE METAL MASTERS | Ep.40 The Furious DJ Battle!?",
+     "duration": "جديد",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=eUvN01Yy02w"
     }
    ]
   },
@@ -2708,5 +2715,5 @@
    ]
   }
  ],
- "version": 29
+ "version": 30
 }
