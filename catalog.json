@@ -380,6 +380,13 @@
      "duration": "جديد",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=bDnrufdfAMc"
+    },
+    {
+     "n": 22,
+     "title": "Funniest Moments from Season 3 | Pokémon Horizons: The Series",
+     "duration": "جديد",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Pn24ZZHfzk8"
     }
    ]
   },
@@ -2778,5 +2785,5 @@
    ]
   }
  ],
- "version": 38
+ "version": 39
 }
