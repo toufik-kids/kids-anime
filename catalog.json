@@ -925,6 +925,13 @@
      "duration": "جديد",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=eUvN01Yy02w"
+    },
+    {
+     "n": 43,
+     "title": "BEYBLADE X | NEW EPISODE! | Ep.110 Counterattack Beacon",
+     "duration": "جديد",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=YB5hYC4GYOo"
     }
    ]
   },
@@ -2792,5 +2799,5 @@
    ]
   }
  ],
- "version": 40
+ "version": 41
 }
