@@ -1,5 +1,5 @@
 {
- "version": 102,
+ "version": 103,
  "series": [
   {
    "id": "beyblade-x-ar",
@@ -3163,6 +3163,34 @@
      "title": "Evolution Ep.39-40 Emperor of the Underground! / Bow Down!",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=pW9a0fGgA_U"
+    },
+    {
+     "n": 240,
+     "title": "BEYBLADE X | NEW EPISODE! | Ep.109 End of the Dread Dragon",
+     "duration": "جديد",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=vy45dznEqoY"
+    },
+    {
+     "n": 241,
+     "title": "BEYBLADE METAL FUSION | Ep.43 The Deck is Stacked",
+     "duration": "جديد",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=f5q-PPemuFk"
+    },
+    {
+     "n": 242,
+     "title": "BEYBLADE METAL MASTERS | Ep.40 The Furious DJ Battle!?",
+     "duration": "جديد",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=eUvN01Yy02w"
+    },
+    {
+     "n": 243,
+     "title": "BEYBLADE X | NEW EPISODE! | Ep.110 Counterattack Beacon",
+     "duration": "جديد",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=YB5hYC4GYOo"
     }
    ]
   },
