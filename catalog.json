@@ -1,5 +1,5 @@
 {
- "version": 100,
+ "version": 102,
  "series": [
   {
    "id": "beyblade-x-ar",
@@ -23,6 +23,27 @@
      "url": "https://www.youtube.com/watch?v=mLruvpW12cA"
     },
     {
+     "n": 10,
+     "title": "الحلقة 10",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PfXAZG8qzgk"
+    },
+    {
+     "n": 20,
+     "title": "الحلقة 20",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=9vPYhUFysWU"
+    },
+    {
+     "n": 25,
+     "title": "الحلقة 25",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=TZKpJ9kkLwc"
+    },
+    {
      "n": 27,
      "title": "الحلقة 27",
      "duration": "",
@@ -44,11 +65,39 @@
      "url": "https://www.youtube.com/watch?v=UYDxcdxlZII"
     },
     {
+     "n": 35,
+     "title": "الحلقة 35",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=qTACm7m_U_4"
+    },
+    {
+     "n": 39,
+     "title": "الحلقة 39",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=r27_TckF9fg"
+    },
+    {
+     "n": 40,
+     "title": "الحلقة 40",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yv5ZhA37maU"
+    },
+    {
      "n": 41,
      "title": "الحلقة 41",
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=sLAd7Hg0e7g"
+    },
+    {
+     "n": 44,
+     "title": "الحلقة 44",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=SZAajNFEecw"
     },
     {
      "n": 46,
@@ -63,6 +112,20 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=Almv7mv67vU"
+    },
+    {
+     "n": 57,
+     "title": "الجزء 2 - الحلقة 6",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=TcGGgoRt_Zw"
+    },
+    {
+     "n": 63,
+     "title": "الجزء 2 - الحلقة 12",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=2TeupzHFTZk"
     }
    ]
   },
@@ -128,6 +191,55 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=La6J5VMyMCA"
+    },
+    {
+     "n": 8,
+     "title": "خودة الثقة بالنفس - المعلم المقنع",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gNSuWL95Ua0"
+    },
+    {
+     "n": 9,
+     "title": "مجموعة الأطياف - اختلاط الحقيقة والكذب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=7-rbcACtmb4"
+    },
+    {
+     "n": 10,
+     "title": "منزل الأشباح",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=kKjF9CWDlr8"
+    },
+    {
+     "n": 11,
+     "title": "القبعة الطائرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=H6MJpvPQ-OM"
+    },
+    {
+     "n": 12,
+     "title": "ضابط الترحال - نافورة قاطع الخشب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=eGihLRsdCns"
+    },
+    {
+     "n": 13,
+     "title": "أداة الشعور - وسادة نوم الهانئ",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=6PZ9aoxgL7o"
+    },
+    {
+     "n": 14,
+     "title": "تلفاز الزمن - القفازات العجيبة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=YbQwvzCb4cc"
     }
    ]
   },
@@ -146,11 +258,25 @@
    "desc": "نزالات البلابل بالعربية من قناة سبيستون الرسمية.",
    "episodes": [
     {
+     "n": 1,
+     "title": "الحلقة 1",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=DQFf9nYrrAM"
+    },
+    {
      "n": 4,
      "title": "الحلقة 4",
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=FcpWxf4vAQA"
+    },
+    {
+     "n": 7,
+     "title": "الحلقة 7",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=uC6jIVqkzeM"
     },
     {
      "n": 11,
@@ -172,6 +298,13 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=gbl1O2WJZDc"
+    },
+    {
+     "n": 15,
+     "title": "مجموعة الحلقات الثالثة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=eEGoXLmoCqc"
     }
    ]
   },
@@ -234,6 +367,41 @@
    "desc": "ماجد وفريق المجد في بطولات كرة القدم، حلقات كاملة مدبلجة بالعربية من قناة كابتن ماجد الرسمية @oliverybenji_campeones (© YOUICHI TAKAHASHI / SHUEISHA, AVEX, TV TOKYO).",
    "episodes": [
     {
+     "n": 15,
+     "title": "إصابة وليد تهز المباراة بالكامل",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=CTiQQqlEiDM"
+    },
+    {
+     "n": 23,
+     "title": "خطة ماجد الذكية تصدم الخصم بالكامل",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=aNnAyVbe2Go"
+    },
+    {
+     "n": 25,
+     "title": "النهاية الصادمة وظهور إد وارنر لأول مرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3Iz1hb_boYA"
+    },
+    {
+     "n": 27,
+     "title": "فيليب كالاهان يقود أخطر نصف نهائي ضد موبيت",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Hdu4-7GH8pU"
+    },
+    {
+     "n": 34,
+     "title": "عودة ماجد تشعل الطريق نحو النهائي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UZhPuTrEQ5Y"
+    },
+    {
      "n": 39,
      "title": "الحلقة 39 - ماجد يواجه القائد الغامض",
      "duration": "",
@@ -281,6 +449,20 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=4YWO6hvkYvQ"
+    },
+    {
+     "n": 58,
+     "title": "تسديدة النسر تظهر مع فريق أوتومو",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=8zh-RAa-STQ"
+    },
+    {
+     "n": 63,
+     "title": "اللاعب منصور يعود لمواجهة بسام",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=bPJVsKAxGX4"
     },
     {
      "n": 69,
@@ -357,11 +539,46 @@
      "url": "https://www.youtube.com/watch?v=E6C5XHiOqSc"
     },
     {
+     "n": 2,
+     "title": "نغمة هي كوكوتاما بيانو",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-bhMRQPd-C0"
+    },
+    {
+     "n": 3,
+     "title": "مغامرات كوكوتاما في المدرسة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=XCFq1SLFmrk"
+    },
+    {
+     "n": 4,
+     "title": "منزل كوكوتاما تحت المطر",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=d0-vOY8r8rc"
+    },
+    {
      "n": 5,
      "title": "الحلقة 5 - ضحاك المثابر",
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=F29pdGp4F1A"
+    },
+    {
+     "n": 6,
+     "title": "ذكريات كوكوتاما الحديقة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NjBXS0EduiU"
+    },
+    {
+     "n": 7,
+     "title": "الذهاب المفاجئ لمدينة الألعاب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=vkWwp0yjQRg"
     },
     {
      "n": 8,
@@ -371,11 +588,74 @@
      "url": "https://www.youtube.com/watch?v=MZFJa4ObV7s"
     },
     {
+     "n": 9,
+     "title": "مغامرات ضحاك مع كوكوتاما",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=afOA8KmfmBY"
+    },
+    {
+     "n": 10,
+     "title": "مدينة ألعاب الكوكوتاما",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yx6RQzOrHwQ"
+    },
+    {
+     "n": 11,
+     "title": "مغامرات كوكوتاما في الجبال",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ukrxTpHWRRc"
+    },
+    {
+     "n": 12,
+     "title": "منافسة بين كوكوتاما الكتاب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=K4nKmYEpELQ"
+    },
+    {
+     "n": 13,
+     "title": "صنف جديد في قائمة المبيعات",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mdw_jcvhpGo"
+    },
+    {
      "n": 14,
      "title": "الحلقة 14 - لمعة هي كوكوتاما الأناقة",
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=a8MhJvtnisg"
+    },
+    {
+     "n": 15,
+     "title": "خلف كل لباس تقليدي قصة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=eO37CRYxk0E"
+    },
+    {
+     "n": 17,
+     "title": "زيارة لمنزل الجدة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=50IMw8FCuIU"
+    },
+    {
+     "n": 18,
+     "title": "الكوكوتاما وكرة القدم",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=u5rzITeXXhA"
+    },
+    {
+     "n": 19,
+     "title": "مغامرات الصيف العجيبة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ONq31S6bZLE"
     },
     {
      "n": 24,
@@ -392,6 +672,13 @@
      "url": "https://www.youtube.com/watch?v=teZkgBVcpuE"
     },
     {
+     "n": 60,
+     "title": "نسمة وأمل في حفل المبيت",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=V9QAoJurLI4"
+    },
+    {
      "n": 82,
      "title": "الحلقة 82 - افتتاح مشفى الكوكوتاما",
      "duration": "",
@@ -404,6 +691,55 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=ACgWroRAAKY"
+    },
+    {
+     "n": 98,
+     "title": "نونا ضحية الإهمال",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=83_Tbc6lwyg"
+    },
+    {
+     "n": 100,
+     "title": "اللغز الغامض",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=07UbqbaIkcM"
+    },
+    {
+     "n": 116,
+     "title": "الحلقة 116",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=niB6xhKIRKs"
+    },
+    {
+     "n": 121,
+     "title": "الحلقة 121",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=GlzLwh4K47M"
+    },
+    {
+     "n": 126,
+     "title": "كنوز نسمة الثمينة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mDUjdMZrLHA"
+    },
+    {
+     "n": 131,
+     "title": "مطاردة في عالم الكوكوتاما",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Vi1B4Pz2FwU"
+    },
+    {
+     "n": 132,
+     "title": "لننقذ عالم الكوكوتاما",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ubiNe0xUePA"
     }
    ]
   },
@@ -421,6 +757,27 @@
    "genre": "أنمي مدبلج عربي",
    "desc": "قصة كوزيت وجان فالجان، أنمي ياباني كلاسيكي مدبلج بالعربية، حلقات كاملة من قناة سبيستون الرسمية.",
    "episodes": [
+    {
+     "n": 1,
+     "title": "فراق الأم وطفلتها",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=vw6uWtKnmXA"
+    },
+    {
+     "n": 5,
+     "title": "شكوك جافير",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=0VpxFkA2jW8"
+    },
+    {
+     "n": 8,
+     "title": "ثوب الصوف",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Vn0QZL_ZY8k"
+    },
     {
      "n": 10,
      "title": "الحلقة 10 - معاناة مادلين",
@@ -471,6 +828,27 @@
      "url": "https://www.youtube.com/watch?v=0ZK67w6WmA0"
     },
     {
+     "n": 34,
+     "title": "المشردون",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mgpa9l2P4yU"
+    },
+    {
+     "n": 40,
+     "title": "ليلة الغضب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Q17f9AjJp5Q"
+    },
+    {
+     "n": 51,
+     "title": "جلاء الحقيقة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NGhnnKp44p0"
+    },
+    {
      "n": 52,
      "title": "الحلقة 52 والأخيرة - الأدوات الفضية",
      "duration": "",
@@ -515,6 +893,13 @@
      "url": "https://www.youtube.com/watch?v=tlq0ITlg6Q0"
     },
     {
+     "n": 6,
+     "title": "صفائح الدم",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=QxdC4DOONjU"
+    },
+    {
      "n": 7,
      "title": "الحلقة 7 - القلب",
      "duration": "",
@@ -529,11 +914,46 @@
      "url": "https://www.youtube.com/watch?v=67v9OmTF4oI"
     },
     {
+     "n": 14,
+     "title": "الفم والأسنان",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=aApaVJTGa9E"
+    },
+    {
+     "n": 16,
+     "title": "الكبد",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4ApsRlcY44c"
+    },
+    {
+     "n": 18,
+     "title": "الجهاز اللمفاوي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=BrgOAP-AlyI"
+    },
+    {
      "n": 19,
      "title": "الحلقة 19 - الهيكل العظمي",
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=NV1pfct6UWM"
+    },
+    {
+     "n": 22,
+     "title": "التطعيم",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rKcKzig9XQw"
+    },
+    {
+     "n": 25,
+     "title": "المناوبات الليلية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3oHNuM_5U9s"
     }
    ]
   },
@@ -552,11 +972,25 @@
    "desc": "هايدي في جبال الألب بالعربية من قناة Studio100 KIDS عربي الرسمية.",
    "episodes": [
     {
+     "n": 2,
+     "title": "كوخ الجد",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=2E4CoTimeJY"
+    },
+    {
      "n": 6,
      "title": "نهاية الصيف",
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=UGi30dXPExU"
+    },
+    {
+     "n": 9,
+     "title": "عالم ألمو الفضي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=t6TNR-cD4BI"
     },
     {
      "n": 10,
@@ -580,6 +1014,13 @@
      "url": "https://www.youtube.com/watch?v=RJRO8CHSRlM"
     },
     {
+     "n": 14,
+     "title": "أخبار حزينة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=8L-VKvXy87k"
+    },
+    {
      "n": 27,
      "title": "الجدة الكبيرة",
      "duration": "",
@@ -592,6 +1033,13 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=ZfBfiTJBkUQ"
+    },
+    {
+     "n": 29,
+     "title": "قلبان",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=6NzIxexg_jA"
     }
    ]
   },
@@ -643,6 +1091,34 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=2OnAiOcsiig"
+    },
+    {
+     "n": 103,
+     "title": "الجزء 1 - الحلقة 3: تجربة خيالية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=x1bpd10-2yA"
+    },
+    {
+     "n": 401,
+     "title": "الجزء 4 - الحلقة 1: كارثة لم تكن في الحسبان",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ijpsbxc-w58"
+    },
+    {
+     "n": 406,
+     "title": "الجزء 4 - الحلقة 6: نسخة طبق الأصل",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=FgJrXlxwKV4"
+    },
+    {
+     "n": 609,
+     "title": "الجزء 6 - الحلقة 9",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=s1WeAvuYHUU"
     }
    ]
   },
@@ -675,6 +1151,13 @@
      "url": "https://www.youtube.com/watch?v=HeHlbAF3sYc"
     },
     {
+     "n": 9,
+     "title": "الحلقة 9",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=SveKAHcKivM"
+    },
+    {
      "n": 11,
      "title": "الحلقة 11",
      "duration": "",
@@ -694,6 +1177,13 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=w1tuUe-ZZVo"
+    },
+    {
+     "n": 43,
+     "title": "الحلقة 43",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=fkecLFRjUTo"
     },
     {
      "n": 44,
@@ -724,6 +1214,13 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=Kw057lTwhBw"
+    },
+    {
+     "n": 10,
+     "title": "الحلقة 10",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=nHSc88UFUpI"
     },
     {
      "n": 13,
@@ -817,6 +1314,216 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=1ffg608-OV4"
+    },
+    {
+     "n": 7,
+     "title": "سندريلا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=2BZBE0IAk7U"
+    },
+    {
+     "n": 8,
+     "title": "ربانزل",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=McJruniqqlQ"
+    },
+    {
+     "n": 9,
+     "title": "أميرة الرقص الإثني عشر",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=o1OuUev-xyg"
+    },
+    {
+     "n": 10,
+     "title": "الجميلة والوحش",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zageJ6zqgpE"
+    },
+    {
+     "n": 11,
+     "title": "الأميرة وحبة البازلاء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hbgUc_ezfXE"
+    },
+    {
+     "n": 12,
+     "title": "الجميلة النائمة والأميرات الأربعة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ihCQI1alr9I"
+    },
+    {
+     "n": 13,
+     "title": "الحورية الصغيرة – الحلقة 1",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AdBmGiU4KXA"
+    },
+    {
+     "n": 14,
+     "title": "الحورية الصغيرة – القرش الصغير",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hfhPlbXgN9g"
+    },
+    {
+     "n": 15,
+     "title": "الحورية الصغيرة – الحلقة 3: البحر الأزرق العميق",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=poSPjMj2weQ"
+    },
+    {
+     "n": 16,
+     "title": "الحورية الصغيرة – الحلقة 4: لننقذ الملك",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=no18T_N7X6I"
+    },
+    {
+     "n": 17,
+     "title": "الحورية الصغيرة – الحلقة 5: الأسماك المختفية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zCuawk_nDfA"
+    },
+    {
+     "n": 18,
+     "title": "الحورية الصغيرة – الحلقة 6: سر الحورية الصغيرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=dZ2H2mlFFvk"
+    },
+    {
+     "n": 19,
+     "title": "الحورية الصغيرة – الحلقة 7: قلب المحيط",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=61lBoTRTR5Q"
+    },
+    {
+     "n": 20,
+     "title": "الحورية الصغيرة – الحلقة 8: الساحرة فيغا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_rznbsk0SHc"
+    },
+    {
+     "n": 21,
+     "title": "الحورية الصغيرة – الحلقة 9: النار العظيمة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NPF_Sf4ZcAk"
+    },
+    {
+     "n": 22,
+     "title": "الحورية الصغيرة – الحلقة 10: جبل الجليد السحري",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mAoe3zp7Dc0"
+    },
+    {
+     "n": 23,
+     "title": "الحورية الصغيرة – الحلقة 11: عصابة القرش والصندوق الذهبي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UpjBGrnjtz4"
+    },
+    {
+     "n": 24,
+     "title": "حورية البحر الصغيرة آرايا والبوابة الغامضة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=RgzYYoTNH_c"
+    },
+    {
+     "n": 25,
+     "title": "حورية البحر أريا والسمكة الحمراء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=IYJwoCX3jSI"
+    },
+    {
+     "n": 26,
+     "title": "سنو وايت والأقزام السبعة 1",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zeOtPIf-Vh4"
+    },
+    {
+     "n": 27,
+     "title": "سنو وايت والمرآة السحرية 2",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Iu8gB5J9tFQ"
+    },
+    {
+     "n": 28,
+     "title": "سنو وايت والأمير المفقود 3",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Cmh8oqmhvgU"
+    },
+    {
+     "n": 29,
+     "title": "سنو وايت والصياد",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=oZEjTRmRxo4"
+    },
+    {
+     "n": 30,
+     "title": "قصة الأميرة النائمة – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=G_9bl-tfzg0"
+    },
+    {
+     "n": 31,
+     "title": "ربانزل – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lzA2u04DL08"
+    },
+    {
+     "n": 32,
+     "title": "سندريلا – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Ww3WYyqFt7M"
+    },
+    {
+     "n": 33,
+     "title": "12 أميرات الرقص – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=a0EMw3Yg3x4"
+    },
+    {
+     "n": 34,
+     "title": "الجميلة والوحش – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=GD-Y9NK8T38"
+    },
+    {
+     "n": 35,
+     "title": "حكايات الأميرات 1 – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Ou_B6xXAimA"
+    },
+    {
+     "n": 36,
+     "title": "الفأرة الصغيرة التي كانت أميرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=b0tmIiHC1uQ"
     }
    ]
   },
@@ -882,6 +1589,195 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=FK1Abvv92tE"
+    },
+    {
+     "n": 8,
+     "title": "كسارة البندق",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=2Galqf44vzw"
+    },
+    {
+     "n": 9,
+     "title": "بائعة الكبريت",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hhCHLgCSsWw"
+    },
+    {
+     "n": 10,
+     "title": "هانسيل وجريتل",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=1ziRfg_1KDw"
+    },
+    {
+     "n": 11,
+     "title": "تومبلينا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lra6wPuYG0s"
+    },
+    {
+     "n": 12,
+     "title": "جاك ونبتة الفاصوليا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NUSDVqcgdEU"
+    },
+    {
+     "n": 13,
+     "title": "بينوكيو",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Zwo-sbUXcYE"
+    },
+    {
+     "n": 14,
+     "title": "هايدي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=XcG9G8zPV3s"
+    },
+    {
+     "n": 15,
+     "title": "كتاب الأدغال",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=v1cr1csr5_Q"
+    },
+    {
+     "n": 16,
+     "title": "أليس في بلاد العجائب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ib1K5O8XebA"
+    },
+    {
+     "n": 17,
+     "title": "ساحر أوز",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hPnLYFhtzPQ"
+    },
+    {
+     "n": 18,
+     "title": "الأقزام وصانع الأحذية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PxpVJheg5wQ"
+    },
+    {
+     "n": 19,
+     "title": "رامبلستيلتسكين",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=kZJCxh_tr3A"
+    },
+    {
+     "n": 20,
+     "title": "بيتر بان",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=SXlLtkLJID8"
+    },
+    {
+     "n": 21,
+     "title": "جولديلوكس والثلاث دببة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hBPPAmg32J8"
+    },
+    {
+     "n": 22,
+     "title": "رجل كعكة الزنجبيل",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NBYqG4QyfOA"
+    },
+    {
+     "n": 23,
+     "title": "الأمير السعيد",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lgSrhQrQ1Vg"
+    },
+    {
+     "n": 24,
+     "title": "الجندب والنملة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=v2RPFRrgXp4"
+    },
+    {
+     "n": 25,
+     "title": "البطة القبيحة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=W8rkC-uxzps"
+    },
+    {
+     "n": 26,
+     "title": "الذئب والخراف السبعة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=n1qI6R8ihzE"
+    },
+    {
+     "n": 27,
+     "title": "الأسد والفأر",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rvsP4tnrKzQ"
+    },
+    {
+     "n": 28,
+     "title": "الخنازير الثلاثة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=7zuUs6pEtZY"
+    },
+    {
+     "n": 29,
+     "title": "عازفو بلدة بريمن",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=a8yApNFQvrI"
+    },
+    {
+     "n": 30,
+     "title": "الثعلب والغراب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=igWj04eJ6NU"
+    },
+    {
+     "n": 31,
+     "title": "الدجاجة الحمراء الصغيرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=G8uf3N8YSZ4"
+    },
+    {
+     "n": 32,
+     "title": "السلحفاة والأرنب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=XwSllmdYUgI"
+    },
+    {
+     "n": 33,
+     "title": "فأر المدينة وفأر القرية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=uAz3tqhyrsY"
+    },
+    {
+     "n": 34,
+     "title": "الذئب والخراف السبعة + جولديلوكس والثلاث دببة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=VHfNWGJRqG4"
     }
    ]
   },
@@ -940,6 +1836,195 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=Hr502NYAgVQ"
+    },
+    {
+     "n": 7,
+     "title": "سندريلا – الحلقة 1",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=6G_xjDsRCJQ"
+    },
+    {
+     "n": 8,
+     "title": "سندريلا – الحلقة 2: الجنية الشريرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=S1O8CGeCeKY"
+    },
+    {
+     "n": 9,
+     "title": "سندريلا – الحلقة 4: الساحرات الثلاث",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=MAqP89yZ5h4"
+    },
+    {
+     "n": 10,
+     "title": "سندريلا – الحلقة 5: الذئب الشرير",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Dt-TybQmJEo"
+    },
+    {
+     "n": 11,
+     "title": "سندريلا – الحلقة 6: الكعكة المسحورة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LsD5FGsFMuU"
+    },
+    {
+     "n": 12,
+     "title": "سندريلا – الحلقة 7: على طريق الألغاز",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Gk0Gol1ZjWY"
+    },
+    {
+     "n": 13,
+     "title": "سندريلا – الحلقة 8: برج الجرس",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JiA1mkOsY6g"
+    },
+    {
+     "n": 14,
+     "title": "سندريلا – الحلقة 9: الفواكه المسحورة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NM3H3p_RtWU"
+    },
+    {
+     "n": 15,
+     "title": "سندريلا والفيل الطائر",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=EbYGt8M5hQs"
+    },
+    {
+     "n": 16,
+     "title": "سندريلا والإناء السحري",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xz4Pe7-KQWU"
+    },
+    {
+     "n": 17,
+     "title": "سندريلا ويوجا الأميرات",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=B-1QGyF05HQ"
+    },
+    {
+     "n": 18,
+     "title": "سندريلا والحذاء الأحمر",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=I4ECep-fsi8"
+    },
+    {
+     "n": 19,
+     "title": "ربانزل – الحلقة 1",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gSBeJ08wHrw"
+    },
+    {
+     "n": 20,
+     "title": "ربانزل – الحلقة 2: صديق ذو شعر طويل",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=RxzY6HchNKw"
+    },
+    {
+     "n": 21,
+     "title": "ربانزل – الحلقة 3: رضيع التنين",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=7U_xRljPdcg"
+    },
+    {
+     "n": 22,
+     "title": "ربانزل – الحلقة 4: فرقة الأميرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=m9HyDpMNahg"
+    },
+    {
+     "n": 23,
+     "title": "ربانزل – الحلقة 5: الأميرات ضد السحرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JEFRIthd4gc"
+    },
+    {
+     "n": 24,
+     "title": "ربانزل – الحلقة 6: رابونزل والألوان المختفية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=tdOy-7r2yGM"
+    },
+    {
+     "n": 25,
+     "title": "ربانزل – الحلقة 8: حفلة عيد ميلاد بياض الثلج",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=jS0PItLqE_E"
+    },
+    {
+     "n": 26,
+     "title": "ربانزل – الحلقة 9: الأمير والورقة المسحورة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_Y4ILNv3gUg"
+    },
+    {
+     "n": 27,
+     "title": "ربانزل – الحلقة 10: أعمال الخير الثلاثة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=d6PJNb8El2k"
+    },
+    {
+     "n": 28,
+     "title": "ربانزل – الحلقة 11: روبانزل والبيضة المسحورة الكبيرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=81n36Qo481M"
+    },
+    {
+     "n": 29,
+     "title": "روبانزل والسمكة المسحورة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=XykPNTgbL70"
+    },
+    {
+     "n": 30,
+     "title": "روبانزل ومتاهة الزهرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=beqPsiBkS6w"
+    },
+    {
+     "n": 31,
+     "title": "رابونزيل – هروب هانسل وجريتل",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=cyX8elaYZEQ"
+    },
+    {
+     "n": 32,
+     "title": "رابونزيل – حلم جولديلوكس",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=YcFCkxxTRW0"
+    },
+    {
+     "n": 33,
+     "title": "رابونزل وعقد ريش سنو وايت",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=p9y3TK0vC9c"
     }
    ]
   },
@@ -1005,6 +2090,216 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=EonYhYSXvGI"
+    },
+    {
+     "n": 8,
+     "title": "علاء الدين ومارد المصباح",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=cqmg_60y7AI"
+    },
+    {
+     "n": 9,
+     "title": "علي بابا والأربعون لصًا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=7OX-dNhCoAk"
+    },
+    {
+     "n": 10,
+     "title": "علي بابا والأربعون لصًا – A Story Arabic",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=cq2gJV4AvSU"
+    },
+    {
+     "n": 11,
+     "title": "سنو وايت والأقزام السبعة – A Story Arabic",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=wvcz1NZolUU"
+    },
+    {
+     "n": 12,
+     "title": "فتاة كسولة وفتاة مجتهدة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=XaohDdsenM8"
+    },
+    {
+     "n": 13,
+     "title": "فتاة الأوز",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=szgCxJfXsgk"
+    },
+    {
+     "n": 14,
+     "title": "الأسد والفأر – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lPftILe-640"
+    },
+    {
+     "n": 15,
+     "title": "رومبلستيلتسكين – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=d1H_Qx-iuG4"
+    },
+    {
+     "n": 16,
+     "title": "البطة القبيحة – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=w0NMPl-YJuo"
+    },
+    {
+     "n": 17,
+     "title": "تومبلينا – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=seSgif2_aKE"
+    },
+    {
+     "n": 18,
+     "title": "هانسيل وجريتل – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=i13QXchQ2Xk"
+    },
+    {
+     "n": 19,
+     "title": "الأقزام وصانع الأحذية – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZQP8tBpzVOs"
+    },
+    {
+     "n": 20,
+     "title": "قصص الساحرة والعملاق",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=nzYVKcZhGFs"
+    },
+    {
+     "n": 21,
+     "title": "بيتر بان – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=jHXcuo29Uks"
+    },
+    {
+     "n": 22,
+     "title": "الحمار الكسول",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=OcuFA6MQcWs"
+    },
+    {
+     "n": 23,
+     "title": "الخنازير الثلاثة – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=KXpS3-wT-Vo"
+    },
+    {
+     "n": 24,
+     "title": "فتاة كسولة وفتاة مجتهدة – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=VlNAD65Ixug"
+    },
+    {
+     "n": 25,
+     "title": "الصياد وزوجته",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4f9jPH63kOw"
+    },
+    {
+     "n": 26,
+     "title": "الجدة السعيدة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=fwXpXbwUSMY"
+    },
+    {
+     "n": 27,
+     "title": "عين وعينان وثلاث عيون – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=CM6ib1KWee8"
+    },
+    {
+     "n": 28,
+     "title": "الحذاء الأحمر – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3GfEpL1ydsU"
+    },
+    {
+     "n": 29,
+     "title": "الأمير والشحاذ",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=q53dXU_SXKA"
+    },
+    {
+     "n": 30,
+     "title": "الجدة الذهبية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gVduflLhcz0"
+    },
+    {
+     "n": 31,
+     "title": "عزيزي روبي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=u0kLaMM9Ek8"
+    },
+    {
+     "n": 32,
+     "title": "الحمل والذئب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=1xPh582eEEI"
+    },
+    {
+     "n": 33,
+     "title": "بالعافية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=9dk6UB8yjSw"
+    },
+    {
+     "n": 34,
+     "title": "العمل الطيب لا يضيع",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=sVnHh5xBzaE"
+    },
+    {
+     "n": 35,
+     "title": "السيدة التي فقدت فطيرتها",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=r2_qznE4jm8"
+    },
+    {
+     "n": 36,
+     "title": "حكايات الحيوانات للأطفال – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gtdM9PCqhUY"
+    },
+    {
+     "n": 37,
+     "title": "الأمير الضفدع – Arabian Fairy Tales",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=WZcX-7v5bDk"
     }
    ]
   },
@@ -1063,6 +2358,111 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=rCqqCdgGxk0"
+    },
+    {
+     "n": 7,
+     "title": "حورية البحر",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xZ20l9djbWg"
+    },
+    {
+     "n": 8,
+     "title": "الأميرة النائمة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=dKJWlBa5-ko"
+    },
+    {
+     "n": 9,
+     "title": "الأميرة وحبة البازلاء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LXDVyfXWNCM"
+    },
+    {
+     "n": 10,
+     "title": "ملكة الثلج (جديد)",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=H76MesimVXU"
+    },
+    {
+     "n": 11,
+     "title": "ملكة الثلج",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ysdDNYhpgUs"
+    },
+    {
+     "n": 12,
+     "title": "الأميرات الراقصات",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mKikyVB2j1o"
+    },
+    {
+     "n": 13,
+     "title": "سندريلا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=jCp1Zv_Nv-c"
+    },
+    {
+     "n": 14,
+     "title": "ربانزل",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xRvfsb21pEs"
+    },
+    {
+     "n": 15,
+     "title": "الأميرة ربانزل طاهية المعجنات",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LOPZnZS20ls"
+    },
+    {
+     "n": 16,
+     "title": "الأميرة ربانزل المحققة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PuaDNvOVkKg"
+    },
+    {
+     "n": 17,
+     "title": "الأميرة ربانزل مصففة الشعر",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=N37hoMZDNXY"
+    },
+    {
+     "n": 18,
+     "title": "الأميرة ربانزل الممثلة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Ol1LCgBFhBs"
+    },
+    {
+     "n": 19,
+     "title": "الأميرة ربانزل – الأطفال المفقودين في الغابة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NVtrq1qYdEQ"
+    },
+    {
+     "n": 20,
+     "title": "هل سيتم كسر السحر عن الأميرة البجعة؟",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=FdremBTtunk"
+    },
+    {
+     "n": 21,
+     "title": "الشرير حبس رابونزيل في قفص",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=E-FPA6s2PzU"
     }
    ]
   },
@@ -1121,6 +2521,76 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=l-JWb8UhROI"
+    },
+    {
+     "n": 7,
+     "title": "بينوكيو",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UkC9nKr39O0"
+    },
+    {
+     "n": 8,
+     "title": "ساحر أوز",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=OrVnfhhG6nU"
+    },
+    {
+     "n": 9,
+     "title": "علي بابا والأربعون لصًا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zoF60Dyf3WA"
+    },
+    {
+     "n": 10,
+     "title": "جاك ونبتة الفاصوليا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=RqlNYmQTVTI"
+    },
+    {
+     "n": 11,
+     "title": "البطة القبيحة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=L7QxKvx2xk4"
+    },
+    {
+     "n": 12,
+     "title": "الخنازير الثلاثة (جديد)",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=89ar4AwTQio"
+    },
+    {
+     "n": 13,
+     "title": "السلحفاة والأرنب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Hw_LT3SooIQ"
+    },
+    {
+     "n": 14,
+     "title": "الجميلة والوحش",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=sWAzhrgHgkA"
+    },
+    {
+     "n": 15,
+     "title": "عقلة الإصبع (جديد)",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AkValdqJvdE"
+    },
+    {
+     "n": 16,
+     "title": "علاء الدين والأميرة ياسمين",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=64p1CQozfak"
     }
    ]
   },
@@ -1172,6 +2642,97 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=O042fmpF58w"
+    },
+    {
+     "n": 6,
+     "title": "الذئب والخراف السبعة في البناء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=6w0j_tc0b6s"
+    },
+    {
+     "n": 7,
+     "title": "الذئب والخراف السبعة – رأس السنة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gs84B7sNWy4"
+    },
+    {
+     "n": 8,
+     "title": "الذئب والخراف السبعة – مغامرة مدينة برشلونة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=RPrVRVWf0c0"
+    },
+    {
+     "n": 9,
+     "title": "الذئب والخراف السبعة – الكشافة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=KQjHRZ2VQIo"
+    },
+    {
+     "n": 10,
+     "title": "الذئب والخراف السبعة في السفينة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=j4-nSFzLpKk"
+    },
+    {
+     "n": 11,
+     "title": "الذئب والخراف السبعة – مغامرة مدينة دبي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=vcjM_Ij9mYs"
+    },
+    {
+     "n": 12,
+     "title": "الذئب والخراف السبعة – مغامرة في مدينة طوكيو",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JPITumm3foQ"
+    },
+    {
+     "n": 13,
+     "title": "الذئب والخراف السبعة – مدينة المغامرات في باريس",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=89YYVdzCdMI"
+    },
+    {
+     "n": 14,
+     "title": "الذئب والخراف السبعة – مغامرة في أرض مصر",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=reVhzJGMcLU"
+    },
+    {
+     "n": 15,
+     "title": "الذئب والعنزات السبعة – الماعزة الأنيقة: 1 نيسان",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=eAXFl9PVF2A"
+    },
+    {
+     "n": 16,
+     "title": "مفاجأة عيد الفصح من الماعز للذئب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=l1h3aWA-0p4"
+    },
+    {
+     "n": 17,
+     "title": "الذئب والعنزات السبعة – قصتين معًا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=2Ic-T_ga9qk"
+    },
+    {
+     "n": 18,
+     "title": "الذئب والعنزات السبعة – مغامرة العام الجديد 2023",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=SgeH8V6SETU"
     }
    ]
   },
@@ -1197,11 +2758,32 @@
      "url": "https://www.youtube.com/watch?v=KJ2k6TPffbI"
     },
     {
+     "duration": "",
+     "n": 3,
+     "title": "Ép.3-4 Paré au décollage ! Propulsion éclair ! / Le Beyblade Club : c'est parti !",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=iXfz1iyy83k"
+    },
+    {
+     "duration": "",
+     "n": 11,
+     "title": "Ép.11-12 Le désespoir de Storm Spryzen / La menace du Bouclier Éjecteur",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gihDb-vvFMw"
+    },
+    {
      "n": 13,
      "title": "Ép.13-14 Le test de Shu !",
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=no7Qx6HPQoc"
+    },
+    {
+     "duration": "",
+     "n": 17,
+     "title": "Ép.17-18 Xcalius de l'extrême ! / Le combat d'équipes ! Trop fastoche !",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Lq4MZCOpbLU"
     },
     {
      "n": 37,
@@ -1218,6 +2800,13 @@
      "url": "https://www.youtube.com/watch?v=xSFhcHHM_Jc"
     },
     {
+     "duration": "",
+     "n": 105,
+     "title": "Turbo Ép.5-6 Combat Turbo ! Valtryek contre Lúinor ! / Le chevalier de l'hiver !",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=jp6i6OpZ3ec"
+    },
+    {
      "n": 109,
      "title": "Rise Ép.9-10 Harmony Pegasus",
      "duration": "",
@@ -1230,6 +2819,13 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=Z3wtrgLnaXA"
+    },
+    {
+     "duration": "",
+     "n": 155,
+     "title": "Rise Ép.5-6 Tous contre Judgement Joker ! / Le sourire de la Chance !",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JFTwM5uxBKU"
     },
     {
      "n": 215,
@@ -1325,6 +2921,27 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=owsKAjZfEHI"
+    },
+    {
+     "duration": "",
+     "n": 5,
+     "title": "Soleil et Lune Ép.1 - Dites Alola à de nouvelles aventures (épisode entier)",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=5N76ogUNFSc"
+    },
+    {
+     "duration": "",
+     "n": 6,
+     "title": "Les horizons Saison 2 Ép.2 (épisode entier, Gulli)",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZbMoV_F5e-c"
+    },
+    {
+     "duration": "",
+     "n": 7,
+     "title": "Les horizons Saison 3 Ép.2 (épisode entier, Gulli)",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=VW445LSOEBk"
     }
    ]
   },
@@ -1369,6 +2986,76 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=eAF5Iu5Qafw"
+    },
+    {
+     "duration": "",
+     "n": 5,
+     "title": "Sailor Moon Ép.1 VF",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=l-60jCS40TY"
+    },
+    {
+     "duration": "",
+     "n": 6,
+     "title": "Doraemon Ép.1 VF",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=fCwIdCLah0g"
+    },
+    {
+     "duration": "",
+     "n": 7,
+     "title": "Haikyu!! Ép.1 VF",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=kS6ukPupFn8"
+    },
+    {
+     "duration": "",
+     "n": 8,
+     "title": "Saint Seiya Ép.1 VF",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=kCTxKVOBrHw"
+    },
+    {
+     "duration": "",
+     "n": 9,
+     "title": "Dragon Ball Ép.1 VF",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=jKpvMDi-kYw"
+    },
+    {
+     "duration": "",
+     "n": 10,
+     "title": "Dragon Ball Z Ép.1 VF",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=vtj-9j2Pgzw"
+    },
+    {
+     "duration": "",
+     "n": 11,
+     "title": "Dragon Ball Super Ép.1 VF",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Y2uetZmPiqs"
+    },
+    {
+     "duration": "",
+     "n": 12,
+     "title": "Fairy Tail 100 Years Quest Ép.1 VF",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=nVepsadcHQU"
+    },
+    {
+     "duration": "",
+     "n": 13,
+     "title": "Black Clover Ép.1 VF",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=WxKQ36RrXU8"
+    },
+    {
+     "duration": "",
+     "n": 14,
+     "title": "Candy Candy Ép.1 VF",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=74WNOnwAW10"
     }
    ]
   },
@@ -1386,6 +3073,13 @@
    "genre": "أنمي نزالات بالإنجليزية",
    "desc": "Complete episodes in English from the official Beyblade channel.",
    "episodes": [
+    {
+     "duration": "",
+     "n": 1,
+     "title": "Ep.1-2 Let's Go! Valtryek! / Kerbeus: Guard Dog of the Underworld!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=eDWhQFoypFM"
+    },
     {
      "n": 15,
      "title": "Ep.15-16 A Fierce Battle! / A Group Lesson!",
@@ -1408,6 +3102,13 @@
      "url": "https://www.youtube.com/watch?v=pIlMce7-IF0"
     },
     {
+     "duration": "",
+     "n": 37,
+     "title": "Ep.37-38 Next Stop, Team Finals! / Fight to the End!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Zx9zE16qlQ4"
+    },
+    {
      "n": 115,
      "title": "Classic Ep.15-16 Going for the Gold",
      "duration": "",
@@ -1415,11 +3116,53 @@
      "url": "https://www.youtube.com/watch?v=j-pYrzGapyg"
     },
     {
+     "duration": "",
+     "n": 201,
+     "title": "Evolution Ep.1-2 Fresh Start! / Fighting Spirit!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=x7jBM_7e4bo"
+    },
+    {
+     "duration": "",
+     "n": 205,
+     "title": "Evolution Ep.5-6 Surprise Attack! / Squad Shake Up!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=pYwkTF3ue9o"
+    },
+    {
+     "duration": "",
+     "n": 207,
+     "title": "Evolution Ep.7-8 Journey to the Top! / Season Opener!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4o9zOogbduc"
+    },
+    {
+     "duration": "",
+     "n": 216,
+     "title": "Evolution Ep.16-17 In Search of Shu! / Snake Pit!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=B8TllF2Gs2Q"
+    },
+    {
+     "duration": "",
+     "n": 220,
+     "title": "Evolution Ep.20-21 New Teammates! / Joshua vs Space Ninjas!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=79L_kEuA3j4"
+    },
+    {
      "n": 231,
      "title": "Evolution Ep.31-32 Big 5! Breaking Through!",
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=VFraEB8LqRA"
+    },
+    {
+     "duration": "",
+     "n": 239,
+     "title": "Evolution Ep.39-40 Emperor of the Underground! / Bow Down!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=pW9a0fGgA_U"
     }
    ]
   },
@@ -1445,11 +3188,46 @@
      "url": "https://www.youtube.com/watch?v=AvROEtm3oSU"
     },
     {
+     "duration": "",
+     "n": 3,
+     "title": "S4 E3 Air Time!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=qn1G5SZK6rM"
+    },
+    {
+     "duration": "",
+     "n": 3,
+     "title": "S5 E3 Takin' It on the Chinchou!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-QUNVe1CXCE"
+    },
+    {
+     "duration": "",
+     "n": 7,
+     "title": "S12 E7 Saving the World from Ruins!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=S2huiIIlxhc"
+    },
+    {
      "n": 15,
      "title": "S3 E15 Fighting Flyer With Fire!",
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=0tmtigRXrdM"
+    },
+    {
+     "duration": "",
+     "n": 17,
+     "title": "S3 E17 Tanks a Lot!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Z2RJwAuj6a8"
+    },
+    {
+     "duration": "",
+     "n": 25,
+     "title": "S4 E25 From Ghost to Ghost!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=EWW0L_R3OCg"
     },
     {
      "n": 26,
@@ -1459,11 +3237,67 @@
      "url": "https://www.youtube.com/watch?v=OIetH55YkDs"
     },
     {
+     "duration": "",
+     "n": 27,
+     "title": "S4 E27 All That Glitters!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=WqEes5ERsVM"
+    },
+    {
+     "duration": "",
+     "n": 28,
+     "title": "S3 E28 Gettin' the Bugs Out!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=HQSuocuOyHI"
+    },
+    {
+     "duration": "",
+     "n": 30,
+     "title": "S4 E30 Moving Pictures!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=F-e8KGGhgmA"
+    },
+    {
+     "duration": "",
+     "n": 34,
+     "title": "S4 E34 The Dunsparce Deception!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=SBF9gHDWHGs"
+    },
+    {
+     "duration": "",
+     "n": 34,
+     "title": "S8 E34 From Brags to Riches!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Uoy7eA9HYL4"
+    },
+    {
+     "duration": "",
+     "n": 38,
+     "title": "S3 E38 Fowl Play!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=IsM0lw95Kdc"
+    },
+    {
+     "duration": "",
+     "n": 39,
+     "title": "S8 E39 The Scheme Team!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PXnxmYXMUG0"
+    },
+    {
      "n": 41,
      "title": "S9 E41 Overjoyed!",
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=YMFSudkUOC4"
+    },
+    {
+     "duration": "",
+     "n": 41,
+     "title": "S11 E41 Playing the Leveling Field!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=uTtQXEjdXIY"
     },
     {
      "n": 43,
@@ -1473,11 +3307,46 @@
      "url": "https://www.youtube.com/watch?v=5255YJFufIs"
     },
     {
+     "duration": "",
+     "n": 43,
+     "title": "S4 E43 Turning Over a New Bayleef!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=vBwRWQPRRcE"
+    },
+    {
+     "duration": "",
+     "n": 44,
+     "title": "S11 E44 Losing Its Lustrous!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=dVptaGMFzVc"
+    },
+    {
+     "duration": "",
+     "n": 45,
+     "title": "S4 E45 The Big Balloon Blow-Up!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=1hLR6wk0kfo"
+    },
+    {
+     "duration": "",
+     "n": 45,
+     "title": "S11 E45 Double Team Turnover!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=aaTc2FM8e14"
+    },
+    {
      "n": 48,
      "title": "S11 E48 Aiding the Enemy!",
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=CY1XZKnOZyA"
+    },
+    {
+     "duration": "",
+     "n": 51,
+     "title": "S11 E51 Jumping Rocket Ship!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=1gorH90cfYw"
     }
    ]
   },
@@ -1531,6 +3400,20 @@
      "url": "https://www.youtube.com/watch?v=811DbomBLaA"
     },
     {
+     "duration": "",
+     "n": 16,
+     "title": "S1 E16 Clean-Up Operation",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=FefCqMmNvZw"
+    },
+    {
+     "duration": "",
+     "n": 17,
+     "title": "S1 E17 Purr-plexed",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=J8ccpqihbe0"
+    },
+    {
      "n": 18,
      "title": "S1 E18 The Beat of Defeat",
      "duration": "",
@@ -1554,6 +3437,13 @@
    "desc": "Full episodes, English dub, from Anime! on TMS Official Channel (TMS Entertainment).",
    "episodes": [
     {
+     "duration": "",
+     "n": 4,
+     "title": "EP04 Chaos Emerald Chaos",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=BNi7ZoeJOOE"
+    },
+    {
      "n": 11,
      "title": "EP11 Fly Spy",
      "duration": "",
@@ -1568,6 +3458,62 @@
      "url": "https://www.youtube.com/watch?v=EbmRA75fF6Y"
     },
     {
+     "duration": "",
+     "n": 15,
+     "title": "EP15 Skirmish in the Sky",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=w0uuhC6LlFM"
+    },
+    {
+     "duration": "",
+     "n": 16,
+     "title": "EP16 Depths of Danger",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=B_uTFBTNI7o"
+    },
+    {
+     "duration": "",
+     "n": 18,
+     "title": "EP18 The Dam Scam",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hnUYv2VhcY8"
+    },
+    {
+     "duration": "",
+     "n": 24,
+     "title": "EP24 How to Catch a Hedgehog",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=039J77RlR5M"
+    },
+    {
+     "duration": "",
+     "n": 28,
+     "title": "EP28 A Chaotic Day",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PnDHLNS58FY"
+    },
+    {
+     "duration": "",
+     "n": 30,
+     "title": "EP30 Heads Up, Tails!",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=V26oyi5GDVw"
+    },
+    {
+     "duration": "",
+     "n": 35,
+     "title": "EP35 Sonic's Big Break",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NEypfVRripI"
+    },
+    {
+     "duration": "",
+     "n": 36,
+     "title": "EP36 Shadow World",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=CoDKAOsd7Uc"
+    },
+    {
      "n": 39,
      "title": "EP39 Defective Detectives",
      "duration": "",
@@ -1575,11 +3521,88 @@
      "url": "https://www.youtube.com/watch?v=s32IbFff9i0"
     },
     {
+     "duration": "",
+     "n": 49,
+     "title": "EP49 Beginning of the End",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rpb3jpNSyDI"
+    },
+    {
+     "duration": "",
+     "n": 51,
+     "title": "EP51 Friends 'Till the End",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=bAo4Tiifwjk"
+    },
+    {
+     "duration": "",
+     "n": 60,
+     "title": "EP60 Trick Sand",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-b2KKXXHJPs"
+    },
+    {
+     "duration": "",
+     "n": 61,
+     "title": "EP61 Ship of Doom",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=SKHF26ZySME"
+    },
+    {
+     "duration": "",
+     "n": 62,
+     "title": "EP62 An Underground Odyssey",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_KiEP2atRwU"
+    },
+    {
      "n": 67,
      "title": "EP67 Testing Time",
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=8ykblfGXgcI"
+    },
+    {
+     "duration": "",
+     "n": 68,
+     "title": "EP68 A Revolutionary Tale",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=CL9tRwaOIzU"
+    },
+    {
+     "duration": "",
+     "n": 69,
+     "title": "EP69 Planet of Misfortune",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=QbzRj1lHeP8"
+    },
+    {
+     "duration": "",
+     "n": 72,
+     "title": "EP72 Zelkova Strikes Back",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=0LGDfZngevs"
+    },
+    {
+     "duration": "",
+     "n": 73,
+     "title": "EP73 Cosmo Conspiracy",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=CkI-2j6V7sQ"
+    },
+    {
+     "duration": "",
+     "n": 76,
+     "title": "EP76 Light in the Darkness",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=7lTR0Ys6k7o"
+    },
+    {
+     "duration": "",
+     "n": 77,
+     "title": "EP77 A Fearless Friend",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rU_nFxK4iek"
     }
    ]
   },
@@ -1612,6 +3635,13 @@
      "url": "https://www.youtube.com/watch?v=fzfCkUDxYKU"
     },
     {
+     "duration": "",
+     "n": 3,
+     "title": "EP03 Treasure Under the Sea",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=g0CFTv_E5po"
+    },
+    {
      "n": 4,
      "title": "EP04 The Sovereign Gold Coins",
      "duration": "",
@@ -1631,6 +3661,20 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=2nGxNPTjOrc"
+    },
+    {
+     "duration": "",
+     "n": 9,
+     "title": "EP09 The Stormy Getaway",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=B4VMJx_Jz9A"
+    },
+    {
+     "duration": "",
+     "n": 17,
+     "title": "EP17 Secret of the Sacred Cross Sword",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JXLDE3wAZe8"
     },
     {
      "n": 22,
@@ -1684,6 +3728,3452 @@
      "duration": "",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=R0nWucTxDj4"
+    }
+   ]
+  },
+  {
+   "id": "tom-sawyer-ar",
+   "title": "مغامرات توم سوير",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/CpOEXI7Puno/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/CpOEXI7Puno/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/CpOEXI7Puno/hqdefault.jpg",
+   "age": "6+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "أنمي مدبلج عربي",
+   "desc": "مغامرات توم سوير وهكلبيري فين على ضفاف المسيسيبي، حلقات كاملة مدبلجة بالعربية من قناة سبيستون الرسمية.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الحلقة 1",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=CpOEXI7Puno"
+    },
+    {
+     "n": 3,
+     "title": "الحلقة 3",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=F4sXxnNv414"
+    },
+    {
+     "n": 16,
+     "title": "الحلقة 16",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Gl7PDFhs4vQ"
+    },
+    {
+     "n": 19,
+     "title": "الحلقة 19",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=VfPDbPKohLo"
+    },
+    {
+     "n": 24,
+     "title": "الحلقة 24",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=jGcvFMkz4Fs"
+    },
+    {
+     "n": 32,
+     "title": "الحلقة 32",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=HMNu5SNg02E"
+    },
+    {
+     "n": 34,
+     "title": "الحلقة 34",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=tH-ddGPKypA"
+    },
+    {
+     "n": 37,
+     "title": "الحلقة 37",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zuIGkYDyp38"
+    },
+    {
+     "n": 38,
+     "title": "الحلقة 38",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=d5My0pdl0TQ"
+    }
+   ]
+  },
+  {
+   "id": "beybattle-turbo-ar",
+   "title": "بي باتل بيرست تيربو",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/hEMlOt3F46k/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/hEMlOt3F46k/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/hEMlOt3F46k/hqdefault.jpg",
+   "age": "7+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "أنمي مدبلج عربي",
+   "desc": "نزالات البلابل مع أغيد وشهاب في موسم تيربو، حلقات كاملة مدبلجة بالعربية من قناة سبيستون الرسمية.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الحلقة 1",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hEMlOt3F46k"
+    },
+    {
+     "n": 3,
+     "title": "الحلقة 3",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hldfy6sFFMU"
+    },
+    {
+     "n": 5,
+     "title": "الحلقة 5",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=1nLmgIcQWg4"
+    },
+    {
+     "n": 9,
+     "title": "الحلقة 9",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3o-QBmqenuQ"
+    },
+    {
+     "n": 28,
+     "title": "الحلقة 28",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mBnF6d920C0"
+    },
+    {
+     "n": 35,
+     "title": "الحلقة 35",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=0HVV33r8wvo"
+    },
+    {
+     "n": 40,
+     "title": "الحلقة 40",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=BUURS5b0BPU"
+    },
+    {
+     "n": 45,
+     "title": "الحلقة 45",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=oY_CLjDtFH0"
+    },
+    {
+     "n": 47,
+     "title": "الحلقة 47",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=krAWH4WxN98"
+    },
+    {
+     "n": 48,
+     "title": "الحلقة 48",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=0SVEyw_meXE"
+    },
+    {
+     "n": 50,
+     "title": "الحلقة 50",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=0HUDt5a6V4o"
+    },
+    {
+     "n": 51,
+     "title": "الحلقة 51 والأخيرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=DwnZ9qWjD-E"
+    }
+   ]
+  },
+  {
+   "id": "beybattle-evolution-ar",
+   "title": "بي باتل بيرست إيفولوشن",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/5AzIMDh-zUQ/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/5AzIMDh-zUQ/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/5AzIMDh-zUQ/hqdefault.jpg",
+   "age": "7+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "أنمي مدبلج عربي",
+   "desc": "شهاب وفريقه في بطولة العالم للبلابل، حلقات كاملة مدبلجة بالعربية من قناة سبيستون الرسمية.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الحلقة 1",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=5AzIMDh-zUQ"
+    },
+    {
+     "n": 2,
+     "title": "الحلقة 2",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=CwceRf8mb54"
+    },
+    {
+     "n": 6,
+     "title": "الحلقة 6",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=V4K3SKTQN9w"
+    },
+    {
+     "n": 9,
+     "title": "الحلقة 9",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=0wwqeCecyuQ"
+    },
+    {
+     "n": 17,
+     "title": "الحلقة 17",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=x2btHkz_Nho"
+    },
+    {
+     "n": 30,
+     "title": "الحلقة 30",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=FJLmenh6G7s"
+    },
+    {
+     "n": 35,
+     "title": "الحلقة 35",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=0Fn44WcUWgo"
+    },
+    {
+     "n": 40,
+     "title": "الحلقة 40",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=wWvqFRdnYNQ"
+    },
+    {
+     "n": 51,
+     "title": "الحلقة 51",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=8YaAVpSoc0E"
+    }
+   ]
+  },
+  {
+   "id": "beybattle-quad-drive-ar",
+   "title": "بي باتل بيرست كواد درايف",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/31iAFaTOaGM/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/31iAFaTOaGM/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/31iAFaTOaGM/hqdefault.jpg",
+   "age": "7+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "أنمي مدبلج عربي",
+   "desc": "جيل جديد من نزالات البلابل بنظام كواد، حلقات كاملة مدبلجة بالعربية من قناة سبيستون الرسمية.",
+   "episodes": [
+    {
+     "n": 3,
+     "title": "الحلقة 3",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=31iAFaTOaGM"
+    },
+    {
+     "n": 4,
+     "title": "الحلقة 4",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zyubQ6QWMyI"
+    },
+    {
+     "n": 7,
+     "title": "الحلقة 7",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=f3MktxdBzYw"
+    },
+    {
+     "n": 10,
+     "title": "الحلقة 10",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=oYmTfjp-dak"
+    },
+    {
+     "n": 19,
+     "title": "الحلقة 19",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rME8CXGmNJ4"
+    }
+   ]
+  },
+  {
+   "id": "beybattle-burst-ar",
+   "title": "بي باتل بيرست",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/I5WcPJbUU0M/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/I5WcPJbUU0M/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/I5WcPJbUU0M/hqdefault.jpg",
+   "age": "7+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "أنمي مدبلج عربي",
+   "desc": "بداية سلسلة بي باتل بيرست مع شهاب وبلبله، حلقات كاملة مدبلجة بالعربية من قناة سبيستون الرسمية.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الحلقة 1",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=I5WcPJbUU0M"
+    },
+    {
+     "n": 2,
+     "title": "الحلقة 2",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rKbM75jBniQ"
+    },
+    {
+     "n": 44,
+     "title": "الحلقة 44",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=8V9NbEzeizY"
+    },
+    {
+     "n": 50,
+     "title": "الحلقة 50",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_NkozYDXEDk"
+    }
+   ]
+  },
+  {
+   "id": "stories-zad-alhikaya",
+   "title": "حكايات زاد الحكايا – حيوانات الغابة",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/EQHO_Hq5LGY/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/EQHO_Hq5LGY/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/EQHO_Hq5LGY/hqdefault.jpg",
+   "age": "3+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "حكايات حيوانات عربية",
+   "desc": "حكايات عربية بالفصحى من إنتاج زاد الحروف (زاد الحكايا) تأليفًا ورسمًا وتحريكًا ودبلجة، عن حيوانات الغابة والقيم، من قناتهم الرسمية على يوتيوب.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الأسد والزهرة السحرية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=EQHO_Hq5LGY"
+    },
+    {
+     "n": 2,
+     "title": "الشبل ملك الغابة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=5W3NXKnRgDk"
+    },
+    {
+     "n": 3,
+     "title": "الثعلب الجائع والأرنب الصغير",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LpQzcQZZmTI"
+    },
+    {
+     "n": 4,
+     "title": "الشبل أرنوب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=80v0DpmCBgA"
+    },
+    {
+     "n": 5,
+     "title": "الأرنب وطعام الشتاء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=y0MyG3vfUCE"
+    },
+    {
+     "n": 6,
+     "title": "ملك الغابة – الأسد أم النمر",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Fp3TXFBLyn8"
+    },
+    {
+     "n": 7,
+     "title": "الفئران الطماعة 3",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=tUeOb9S7o2w"
+    },
+    {
+     "n": 8,
+     "title": "ميمون والأسد الشرير",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=SwuY0ClSC8M"
+    },
+    {
+     "n": 9,
+     "title": "المهر الصغير",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4pkBA2eSlh4"
+    },
+    {
+     "n": 10,
+     "title": "الطبيب ميمون",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=eB3sCwwzZQo"
+    },
+    {
+     "n": 11,
+     "title": "الأسد المتكبر",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=YaO3URch7Og"
+    },
+    {
+     "n": 12,
+     "title": "الأسد الجريح",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=BY32-5ipLcw"
+    },
+    {
+     "n": 13,
+     "title": "الأسد والسنجاب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=XeGruiZyPoo"
+    },
+    {
+     "n": 14,
+     "title": "الأسد والببغاء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=L49LxxClkDc"
+    },
+    {
+     "n": 15,
+     "title": "مجمع حلقات – الأسد الملك العادل",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xJr4JBTmeu0"
+    }
+   ]
+  },
+  {
+   "id": "stories-prophets-ata",
+   "title": "حكايات قصص الأنبياء – ATA",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/BivlFgHfSsk/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/BivlFgHfSsk/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/BivlFgHfSsk/hqdefault.jpg",
+   "age": "6+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "حكايات قصص الأنبياء",
+   "desc": "أفلام وحلقات رسوم متحركة عربية في قصص الأنبياء من إنتاج ATA Animation Studio وقناته الرسمية على يوتيوب؛ بعضها أعمال طويلة تناسب الأطفال الأكبر سنًا.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "حبيب الله – الجزء الأول",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=BivlFgHfSsk"
+    },
+    {
+     "n": 2,
+     "title": "حبيب الله – الجزء الثاني",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rQwVa6Rj2yE"
+    },
+    {
+     "n": 3,
+     "title": "كليم الله موسى – الجزء الأول",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PgBQLA_Nl2A"
+    },
+    {
+     "n": 4,
+     "title": "كليم الله موسى – الجزء الثاني",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JB-aAvXevKw"
+    },
+    {
+     "n": 5,
+     "title": "خليل الله إبراهيم",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lyeMK0T44fk"
+    },
+    {
+     "n": 6,
+     "title": "فيلم يوسف الصديق",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=FxM8PbqJdPM"
+    },
+    {
+     "n": 7,
+     "title": "مسلسل يوسف الصديق – الحلقة 1",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=IBs34vpUiZg"
+    },
+    {
+     "n": 8,
+     "title": "مسلسل يوسف الصديق – الحلقة 2",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=oEsER3PVQys"
+    },
+    {
+     "n": 9,
+     "title": "مسلسل يوسف الصديق – الحلقة 8",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AkRG5GLLlyM"
+    },
+    {
+     "n": 10,
+     "title": "مسلسل يوسف الصديق – حلقة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=5NHswUyi_p4"
+    },
+    {
+     "n": 11,
+     "title": "فيلم رحلة نبي الله نوح",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=K_BmDXPimi0"
+    },
+    {
+     "n": 12,
+     "title": "يوسف وكيد إخوته",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AUF_Ri16_CA"
+    }
+   ]
+  },
+  {
+   "id": "stories-majid-kids",
+   "title": "حكايات ماجد – أمونة وزكية وفطين",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/aseAbpT5B7s/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/aseAbpT5B7s/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/aseAbpT5B7s/hqdefault.jpg",
+   "age": "3+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "حكايات أطفال عربية",
+   "desc": "حلقات كاملة عربية من قناة Majid Kids ماجد الرسمية (عالم ماجد / شركة أبوظبي للإعلام): أمونة المزيونة وزكية الذكية وفطين وحكايات أبو الظرفاء.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "حكايات أبو الظرفاء – الحلقة الأولى",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=aseAbpT5B7s"
+    },
+    {
+     "n": 2,
+     "title": "أمونة – هدايا أمونة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=M7eDpRNGqB8"
+    },
+    {
+     "n": 3,
+     "title": "أمونة – نعمة المياه",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=fWdTs_xocgA"
+    },
+    {
+     "n": 4,
+     "title": "أمونة المزيونة – كيكة أمونة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hNrEGbQ8pYQ"
+    },
+    {
+     "n": 5,
+     "title": "أمونة – آخر يوم مدرسة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=VXYQoRmHASI"
+    },
+    {
+     "n": 6,
+     "title": "أمونة – النجمة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=kjI_FJZ0hf8"
+    },
+    {
+     "n": 7,
+     "title": "أمونة – صديقتي النحلة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=5nplBC2Wfy4"
+    },
+    {
+     "n": 8,
+     "title": "زكية الذكية – محل الألعاب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=x2s2lgMs6II"
+    },
+    {
+     "n": 9,
+     "title": "زكية الذكية – المتهمة زكية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=iomHnxPyNGU"
+    },
+    {
+     "n": 10,
+     "title": "زكية الذكية – المتابع رقم 18",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-EVDPXRpf1s"
+    },
+    {
+     "n": 11,
+     "title": "فطين – بوصلة قطين",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JCXN-lHALhI"
+    },
+    {
+     "n": 12,
+     "title": "فطين – البصمة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=39089RzAgp8"
+    }
+   ]
+  },
+  {
+   "id": "stories-madrasa",
+   "title": "حكايات قصص مدرسة",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/05dB485E3JY/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/05dB485E3JY/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/05dB485E3JY/hqdefault.jpg",
+   "age": "3+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "حكايات قبل النوم عربية",
+   "desc": "قصص أطفال عربية مصورة من منصة مدرسة التعليمية (مؤسسة مبادرات محمد بن راشد آل مكتوم العالمية) وقناتها الرسمية Madrasa على يوتيوب.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "علبة الأحلام السحرية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=05dB485E3JY"
+    },
+    {
+     "n": 2,
+     "title": "حياة بلا ألوان – الجزء الأول",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UjLQers4c9k"
+    },
+    {
+     "n": 3,
+     "title": "الحمار الطماع",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4jxWj1_VuVw"
+    },
+    {
+     "n": 4,
+     "title": "أحلى أميرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=6wOe1YaWxck"
+    },
+    {
+     "n": 5,
+     "title": "حمدان والخنفساء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=dfCrGojFGnY"
+    },
+    {
+     "n": 6,
+     "title": "العمليق الأخضر الصغير",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ldDXog8hGUg"
+    },
+    {
+     "n": 7,
+     "title": "الجنيات كثيرات الكلام",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NIrv_edKI5E"
+    },
+    {
+     "n": 8,
+     "title": "النقطة الضائعة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NYZj9f6XDCw"
+    },
+    {
+     "n": 9,
+     "title": "أمي طويلة.. طويلة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_wbWukyenCs"
+    },
+    {
+     "n": 10,
+     "title": "مجموعة قصص ممتعة لقصص ما قبل النوم",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=FhzggZ-NADc"
+    },
+    {
+     "n": 11,
+     "title": "قصص ممتعة ومفيدة للأطفال",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=7Iz-s6UiFnI"
+    }
+   ]
+  },
+  {
+   "id": "stories-rosie-arabic",
+   "title": "حكايات دنيا روزي",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/Nz2sy7KTFSk/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/Nz2sy7KTFSk/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Nz2sy7KTFSk/hqdefault.jpg",
+   "age": "3+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "حكايات أطفال مدبلجة",
+   "desc": "حلقات دنيا روزي (Everything's Rosie) بالعربية من قناة المنتج الرسمية @rosiestoriesarabic؛ إنتاج V&S Entertainment لقناة CBeebies وعُرض على قناة براعم. بعض الحلقات تجميعات طويلة بفصول.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "أصدقاء روزي يلعبون لعبة تمويه",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Nz2sy7KTFSk"
+    },
+    {
+     "n": 2,
+     "title": "لا تخافوا من الرعد والبرق!",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=nyspYyG6qtk"
+    },
+    {
+     "n": 3,
+     "title": "رومبا يريد أن ينمو طويل القامة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=nTV2nsPdIvU"
+    },
+    {
+     "n": 4,
+     "title": "دروس صغيرة – روزي تعلم صديقاتها",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=SmBxdd4i2ts"
+    },
+    {
+     "n": 5,
+     "title": "لعبة الاختباء والفراولة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=HeaUHtAhvkU"
+    },
+    {
+     "n": 6,
+     "title": "ليلة مخيفة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=9BJCo-Ju_rQ"
+    },
+    {
+     "n": 7,
+     "title": "هل يمكنك أن تكوني شجرة مثل لين",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=EiBOaJ4VQhY"
+    },
+    {
+     "n": 8,
+     "title": "حكاية لين الساحرة مع الدببة الأربعة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=S8tb8Z2Nku4"
+    },
+    {
+     "n": 9,
+     "title": "أصوات مخيفة في الليل!",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_vo-KZC_Lwk"
+    },
+    {
+     "n": 10,
+     "title": "رقصة لين – تعلم الثقة بالنفس",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=CvanKGmgpxY"
+    },
+    {
+     "n": 11,
+     "title": "حفلة روزي المفاجئة مع رومبا وبينون",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=RB-emXx1Ybw"
+    },
+    {
+     "n": 12,
+     "title": "سباق روزي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=6O22GVx1NpI"
+    },
+    {
+     "n": 13,
+     "title": "أجنحة كرز السحرية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=QAqcammyHgs"
+    },
+    {
+     "n": 14,
+     "title": "المفاجأة الكبرى مع بينون",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JrjmmnAOj1E"
+    }
+   ]
+  },
+  {
+   "id": "stories-kids-planet-arabic",
+   "title": "حكايات قبل النوم – Kids Planet عربي",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/OfAF2aG9t4g/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/OfAF2aG9t4g/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/OfAF2aG9t4g/hqdefault.jpg",
+   "age": "3+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "حكايات قبل النوم عربية",
+   "desc": "حكايات وقصص معنوية عربية للأطفال قبل النوم من قناة Kids Planet عربي الرسمية (@kidsplanetarabic) على يوتيوب، الناشرة للقصص العربية منذ 2017.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "البحث عن الملكة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=OfAF2aG9t4g"
+    },
+    {
+     "n": 2,
+     "title": "حفل زفاف للأميرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=HC455oFO17c"
+    },
+    {
+     "n": 3,
+     "title": "النملة والجندب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=GMJTT6eryHU"
+    },
+    {
+     "n": 4,
+     "title": "الأميرة الشقية والمرآة السحرية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=w_RDAZAITa4"
+    },
+    {
+     "n": 5,
+     "title": "سعادة ستيلا الغارمة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=tV0aJuqzve8"
+    },
+    {
+     "n": 6,
+     "title": "لا شيء يأتي من لا شيء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=bVVvjLatWSY"
+    },
+    {
+     "n": 7,
+     "title": "الحورية الطماعة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=a-lsw-NOL_8"
+    },
+    {
+     "n": 8,
+     "title": "الساحر والكمان",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=j2HQ18eljM4"
+    },
+    {
+     "n": 9,
+     "title": "قصة قوس قزح",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=G_DiOsw1jiQ"
+    },
+    {
+     "n": 10,
+     "title": "القطة السحرية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xQ-9pWjTc3k"
+    },
+    {
+     "n": 11,
+     "title": "الوجه السحري",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ycobIEq_OwU"
+    },
+    {
+     "n": 12,
+     "title": "الساحر المبتدئ",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rEuAmqv2ETE"
+    },
+    {
+     "n": 13,
+     "title": "السحرية السحرية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=QSjVsBSUfnA"
+    }
+   ]
+  },
+  {
+   "age": "7+",
+   "backdrop": "https://i.ytimg.com/vi/hmZBcEKfaqU/hqdefault.jpg",
+   "desc": "فيلم أنمي كامل بالدبلجة الإنجليزية من قناة Anime! on TMS الرسمية، مغامرة جزيرة الكنز الكلاسيكية.",
+   "dubbed": true,
+   "episodes": [
+    {
+     "duration": "",
+     "n": 1,
+     "title": "Full Movie - English Dub",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hmZBcEKfaqU"
+    }
+   ],
+   "genre": "فيلم أنمي مغامرات بالإنجليزية",
+   "id": "treasure-island-film-en",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/hmZBcEKfaqU/hqdefault.jpg",
+   "status": "مكتمل",
+   "thumb": "https://i.ytimg.com/vi/hmZBcEKfaqU/hqdefault.jpg",
+   "title": "Treasure Island (1987)",
+   "year": "1987"
+  },
+  {
+   "age": "7+",
+   "backdrop": "https://i.ytimg.com/vi/x91GHw1CccA/hqdefault.jpg",
+   "desc": "ثلاثة أفلام يوغي كاملة بالإنجليزية في فيديو واحد من قناة CONtv المرخّصة: Pyramid of Light ثم Bonds Beyond Time (1:29:26) ثم The Dark Side of Dimensions (2:19:28).",
+   "dubbed": true,
+   "episodes": [
+    {
+     "duration": "",
+     "n": 1,
+     "title": "Pyramid of Light + Bonds Beyond Time + Dark Side of Dimensions - Full Movies",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=x91GHw1CccA"
+    }
+   ],
+   "genre": "فيلم أنمي مغامرات بالإنجليزية",
+   "id": "yugioh-movies-marathon-en",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/x91GHw1CccA/hqdefault.jpg",
+   "status": "مكتمل",
+   "thumb": "https://i.ytimg.com/vi/x91GHw1CccA/hqdefault.jpg",
+   "title": "Yu-Gi-Oh! Movie Marathon (3 Films)",
+   "year": "2004"
+  },
+  {
+   "age": "10+",
+   "backdrop": "https://i.ytimg.com/vi/LMzo-X9frFU/hqdefault.jpg",
+   "desc": "فيلم أنمي التنس الكلاسيكي كاملاً من قناة CONtv المرخّصة (إخراج Osamu Dezaki، إنتاج TMS).",
+   "dubbed": false,
+   "episodes": [
+    {
+     "duration": "",
+     "n": 1,
+     "title": "Full Theatrical Film",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LMzo-X9frFU"
+    }
+   ],
+   "genre": "فيلم أنمي رياضي كلاسيكي",
+   "id": "aim-for-the-ace-film",
+   "lang": "ja",
+   "poster": "https://i.ytimg.com/vi/LMzo-X9frFU/hqdefault.jpg",
+   "status": "مكتمل",
+   "thumb": "https://i.ytimg.com/vi/LMzo-X9frFU/hqdefault.jpg",
+   "title": "Aim for the Ace! The Movie (1979)",
+   "year": "1979"
+  },
+  {
+   "age": "7+",
+   "backdrop": "https://i.ytimg.com/vi/920AI8ThB6Q/hqdefault.jpg",
+   "desc": "مغامرات كونان من إخراج هاياو ميازاكي. الحلقات 5-8 بالدبلجة الإنجليزية من Midnight Pulp المرخّصة، والحلقات 1-4 بالصوت الياباني الأصلي من CONtv.",
+   "dubbed": true,
+   "episodes": [
+    {
+     "duration": "",
+     "n": 1,
+     "title": "Episodes 1-4 Marathon (Japanese audio)",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=920AI8ThB6Q"
+    },
+    {
+     "duration": "",
+     "n": 5,
+     "title": "Episodes 5-8 Marathon (English Dub)",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yvUrTgpUWRg"
+    }
+   ],
+   "genre": "أنمي مغامرات بالإنجليزية",
+   "id": "future-boy-conan-en",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/920AI8ThB6Q/hqdefault.jpg",
+   "status": "مكتمل",
+   "thumb": "https://i.ytimg.com/vi/920AI8ThB6Q/hqdefault.jpg",
+   "title": "Future Boy Conan",
+   "year": "1978"
+  },
+  {
+   "age": "7+",
+   "backdrop": "https://i.ytimg.com/vi/jwAjPl1Q8Rk/hqdefault.jpg",
+   "desc": "نزالات الروبوتات مع إيكي وميتابي، حلقات كاملة بالإنجليزية من قناة Midnight Pulp المرخّصة.",
+   "dubbed": true,
+   "episodes": [
+    {
+     "duration": "",
+     "n": 1,
+     "title": "Season 1 Episodes 1-4 Marathon (English)",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=jwAjPl1Q8Rk"
+    },
+    {
+     "duration": "",
+     "n": 5,
+     "title": "Season 1 Episodes 5-8 Marathon (English)",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=DogUwAgR-u4"
+    }
+   ],
+   "genre": "أنمي روبوتات بالإنجليزية",
+   "id": "medabots-en",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/jwAjPl1Q8Rk/hqdefault.jpg",
+   "status": "مكتمل",
+   "thumb": "https://i.ytimg.com/vi/jwAjPl1Q8Rk/hqdefault.jpg",
+   "title": "Medabots",
+   "year": "1999"
+  },
+  {
+   "age": "7+",
+   "backdrop": "https://i.ytimg.com/vi/9025UtFcXQI/hqdefault.jpg",
+   "desc": "حلقات كاملة بالإنجليزية من قناة Yu-Gi-Oh! الرسمية: جايدن في أكاديمية المبارزة.",
+   "dubbed": true,
+   "episodes": [
+    {
+     "duration": "",
+     "n": 1,
+     "title": "S1 E1 The Next King of Games",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=9025UtFcXQI"
+    },
+    {
+     "duration": "",
+     "n": 2,
+     "title": "S1 E2 Welcome to Duel Academy",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=FikdX6527OI"
+    },
+    {
+     "duration": "",
+     "n": 3,
+     "title": "S1 E3 A Duel In Love",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=pedH6fhCpdI"
+    }
+   ],
+   "genre": "أنمي مبارزات بالإنجليزية",
+   "id": "yugioh-gx-en-full",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/9025UtFcXQI/hqdefault.jpg",
+   "status": "مكتمل",
+   "thumb": "https://i.ytimg.com/vi/9025UtFcXQI/hqdefault.jpg",
+   "title": "Yu-Gi-Oh! GX",
+   "year": "2004"
+  },
+  {
+   "age": "7+",
+   "backdrop": "https://i.ytimg.com/vi/v9ok0BuXnZc/hqdefault.jpg",
+   "desc": "حلقات كاملة بالإنجليزية من قناة BEYBLADE الرسمية.",
+   "dubbed": true,
+   "episodes": [
+    {
+     "duration": "",
+     "n": 1,
+     "title": "Ep.1 X",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=v9ok0BuXnZc"
+    },
+    {
+     "duration": "",
+     "n": 2,
+     "title": "Ep.2 Multi-Colored Ambush",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=fR1bGAsXebU"
+    }
+   ],
+   "genre": "أنمي بلابل بالإنجليزية",
+   "id": "beyblade-x-en",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/v9ok0BuXnZc/hqdefault.jpg",
+   "status": "مستمر",
+   "thumb": "https://i.ytimg.com/vi/v9ok0BuXnZc/hqdefault.jpg",
+   "title": "Beyblade X (English)",
+   "year": "2023"
+  },
+  {
+   "age": "7+",
+   "backdrop": "https://i.ytimg.com/vi/0rkapdIl7-M/hqdefault.jpg",
+   "desc": "حلقات كاملة بالفرنسية من قناة BEYBLADE الفرنسية الرسمية: مغامرات جينغكا وبيغاسوس.",
+   "dubbed": true,
+   "episodes": [
+    {
+     "duration": "",
+     "n": 5,
+     "title": "Metal Fusion Ép.5 La vengeance du Cancer",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=0rkapdIl7-M"
+    },
+    {
+     "duration": "",
+     "n": 102,
+     "title": "Metal Masters Ép.2 Le bladeur obstiné",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xSz3IbENy3E"
+    }
+   ],
+   "genre": "أنمي بلابل بالفرنسية",
+   "id": "beyblade-metal-fr",
+   "lang": "fr",
+   "poster": "https://i.ytimg.com/vi/0rkapdIl7-M/hqdefault.jpg",
+   "status": "مكتمل",
+   "thumb": "https://i.ytimg.com/vi/0rkapdIl7-M/hqdefault.jpg",
+   "title": "Beyblade Metal Fusion / Masters (Français)",
+   "year": "2009"
+  },
+  {
+   "id": "khamsa-well-of-oblivion-film-ar",
+   "title": "خامسة – بئر النسيان",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/ad2_kdeyK1A/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/ad2_kdeyK1A/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/ad2_kdeyK1A/hqdefault.jpg",
+   "age": "10+",
+   "dubbed": false,
+   "status": "مكتمل",
+   "year": 2022,
+   "genre": "فيلم أنمي • رسوم متحركة جزائرية عائلية",
+   "desc": "أول فيلم رسوم متحركة طويل جزائري، بالعربية الأصلية، إصدار رسمي من D-clik Production. طفل فاقد الذاكرة في بئر مظلمة مع مخلوقين؛ أجواؤه غامضة قليلًا لذا للأطفال الأكبر سنًا.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الفيلم كاملاً",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ad2_kdeyK1A"
+    }
+   ]
+  },
+  {
+   "id": "digimon-tri-1-reunion-film-en",
+   "title": "Digimon Adventure tri. 1: Reunion",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/3I54Iq2A34Q/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/3I54Iq2A34Q/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/3I54Iq2A34Q/hqdefault.jpg",
+   "age": "10+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": 2015,
+   "genre": "فيلم أنمي • مغامرات ديجيمون",
+   "desc": "الفيلم الأول من سلسلة Digimon Adventure tri. كاملًا ومدبلجًا بالإنجليزية من Shout! Studios المرخّصة، إنتاج Toei. عودة الأبطال وديجيموناتهم لمواجهة تهديد جديد.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الفيلم كاملاً",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3I54Iq2A34Q"
+    }
+   ]
+  },
+  {
+   "id": "digimon-tri-2-determination-film-en",
+   "title": "Digimon Adventure tri. 2: Determination",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/x3xW3btFzUA/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/x3xW3btFzUA/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/x3xW3btFzUA/hqdefault.jpg",
+   "age": "10+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": 2016,
+   "genre": "فيلم أنمي • مغامرات ديجيمون",
+   "desc": "الفيلم الثاني من Digimon Adventure tri. كاملًا ومدبلجًا بالإنجليزية من Shout! Studios المرخّصة، إنتاج Toei.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الفيلم كاملاً",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=x3xW3btFzUA"
+    }
+   ]
+  },
+  {
+   "id": "digimon-tri-3-confession-film-en",
+   "title": "Digimon Adventure tri. 3: Confession",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/OUgP9iydmbg/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/OUgP9iydmbg/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/OUgP9iydmbg/hqdefault.jpg",
+   "age": "10+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": 2016,
+   "genre": "فيلم أنمي • مغامرات ديجيمون",
+   "desc": "الفيلم الثالث من Digimon Adventure tri. كاملًا ومدبلجًا بالإنجليزية من Shout! Studios المرخّصة، إنتاج Toei.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الفيلم كاملاً",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=OUgP9iydmbg"
+    }
+   ]
+  },
+  {
+   "id": "digimon-tri-4-loss-film-en",
+   "title": "Digimon Adventure tri. 4: Loss",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/QOw9TmGk0UQ/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/QOw9TmGk0UQ/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/QOw9TmGk0UQ/hqdefault.jpg",
+   "age": "10+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": 2017,
+   "genre": "فيلم أنمي • مغامرات ديجيمون",
+   "desc": "الفيلم الرابع من Digimon Adventure tri. كاملًا ومدبلجًا بالإنجليزية من Shout! Studios المرخّصة، إنتاج Toei.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الفيلم كاملاً",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=QOw9TmGk0UQ"
+    }
+   ]
+  },
+  {
+   "id": "digimon-tri-5-coexistence-film-en",
+   "title": "Digimon Adventure tri. 5: Coexistence",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/pRmw4w2q8Rw/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/pRmw4w2q8Rw/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/pRmw4w2q8Rw/hqdefault.jpg",
+   "age": "10+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": 2017,
+   "genre": "فيلم أنمي • مغامرات ديجيمون",
+   "desc": "الفيلم الخامس من Digimon Adventure tri. كاملًا ومدبلجًا بالإنجليزية من Shout! Studios المرخّصة، إنتاج Toei.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الفيلم كاملاً",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=pRmw4w2q8Rw"
+    }
+   ]
+  },
+  {
+   "id": "digimon-tri-6-future-film-en",
+   "title": "Digimon Adventure tri. 6: Future",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/kgXsl4lK6lo/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/kgXsl4lK6lo/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/kgXsl4lK6lo/hqdefault.jpg",
+   "age": "10+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": 2018,
+   "genre": "فيلم أنمي • مغامرات ديجيمون",
+   "desc": "الفيلم السادس والأخير من Digimon Adventure tri. كاملًا ومدبلجًا بالإنجليزية من Shout! Studios المرخّصة، إنتاج Toei.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الفيلم كاملاً",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=kgXsl4lK6lo"
+    }
+   ]
+  },
+  {
+   "id": "house-of-lost-cape-film-en",
+   "title": "The House of the Lost on the Cape",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/y4kWVrUuUjI/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/y4kWVrUuUjI/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/y4kWVrUuUjI/hqdefault.jpg",
+   "age": "10+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": 2021,
+   "genre": "فيلم أنمي • فانتازيا عائلية مؤثرة",
+   "desc": "فيلم عائلي كامل مدبلج بالإنجليزية من Shout! Studios. فتاتان وبيت سحري على رأس بحري يساعدانهما على تجاوز الفقد؛ مؤثر وحزين قليلًا لذا للأكبر سنًا.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الفيلم كاملاً",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=y4kWVrUuUjI"
+    }
+   ]
+  },
+  {
+   "id": "penguin-highway-film-en",
+   "title": "Penguin Highway",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/tqUY4vioKV4/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/tqUY4vioKV4/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/tqUY4vioKV4/hqdefault.jpg",
+   "age": "10+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": 2018,
+   "genre": "فيلم أنمي • فانتازيا عائلية وحيوانات",
+   "desc": "فيلم كامل مدبلج بالإنجليزية من Shout! Studios / Eleven Arts. صبي فضولي يحقق في ظهور بطاريق غامض في مدينته.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الفيلم كاملاً",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=tqUY4vioKV4"
+    }
+   ]
+  },
+  {
+   "id": "poupelle-chimney-town-film-en",
+   "title": "Poupelle of Chimney Town",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/OW5uoVcopI8/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/OW5uoVcopI8/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/OW5uoVcopI8/hqdefault.jpg",
+   "age": "7+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": 2020,
+   "genre": "فيلم أنمي • فانتازيا عائلية",
+   "desc": "فيلم عائلي كامل مدبلج بالإنجليزية من Shout! Studios / Eleven Arts. صبي وصديقه المصنوع من القمامة يبحثان عن النجوم فوق مدينة المداخن.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الفيلم كاملاً",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=OW5uoVcopI8"
+    }
+   ]
+  },
+  {
+   "id": "yugioh-bonds-beyond-time-film-en",
+   "title": "Yu-Gi-Oh! The Movie: Bonds Beyond Time",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/u0LpBT1UTPE/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/u0LpBT1UTPE/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/u0LpBT1UTPE/hqdefault.jpg",
+   "age": "10+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": 2010,
+   "genre": "فيلم أنمي • مبارزات يوغي يو",
+   "desc": "فيلم يوغي يو كامل مدبلج بالإنجليزية من قناة CONtv المرخّصة. ثلاثة مبارزين من أزمنة مختلفة يتحدون ضد بارادوكس.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الفيلم كاملاً",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=u0LpBT1UTPE"
+    }
+   ]
+  },
+  {
+   "id": "yugioh-dark-side-dimensions-film-en",
+   "title": "Yu-Gi-Oh!: The Dark Side of Dimensions",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/h-AEPFNIJFc/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/h-AEPFNIJFc/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/h-AEPFNIJFc/hqdefault.jpg",
+   "age": "10+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": 2016,
+   "genre": "فيلم أنمي • مبارزات يوغي يو",
+   "desc": "فيلم يوغي يو كامل مدبلج بالإنجليزية من قناة CONtv المرخّصة. يوغي وكايبا في مواجهة أخيرة بعد أحداث السلسلة الأصلية.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الفيلم كاملاً",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=h-AEPFNIJFc"
+    }
+   ]
+  },
+  {
+   "id": "quran-saudi-official",
+   "title": "تلاوات من الحرم المكي — قناة القرآن الكريم السعودية الرسمية",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/43VUgTcsk9o/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/43VUgTcsk9o/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/43VUgTcsk9o/hqdefault.jpg",
+   "age": "7+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "قرآن تلاوات رسمية",
+   "desc": "تلاوات رسمية من قناة القرآن الكريم السعودية التابعة لهيئة الإذاعة والتلفزيون السعودية، بث الحرم المكي الشريف، بأصوات أئمة وقراء الحرم.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "صلاة المغرب من المسجد الحرام — الشيخ فيصل غزاوي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=43VUgTcsk9o"
+    },
+    {
+     "n": 2,
+     "title": "سورة الكهف — الشيخ عماد زهير حافظ",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=bGKi9VmlBWg"
+    },
+    {
+     "n": 3,
+     "title": "سورة الرحمن — القارئ عبدالله خياط",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=owjPVdEPC6E"
+    },
+    {
+     "n": 4,
+     "title": "سورة طه — القارئ عبدالله الخياط",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ux-BIq-kSw8"
+    },
+    {
+     "n": 5,
+     "title": "سورة الإسراء — الشيخ عبدالرحمن السديس",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LWbNMmtX2D4"
+    },
+    {
+     "n": 6,
+     "title": "سورة يونس — القارئ عبدالهادي كناكري",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=C_1Fa4jKZY0"
+    },
+    {
+     "n": 7,
+     "title": "سورة الرعد — القارئ زكي داغستاني",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=QofSW_UyLOQ"
+    },
+    {
+     "n": 8,
+     "title": "سورة المجادلة — القارئ عبدالباسط عبدالصمد",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=1a8wEp7-I_w"
+    },
+    {
+     "n": 9,
+     "title": "سورة الشعراء — القارئ ماهر المعيقلي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=IrXhh_P_Ygo"
+    },
+    {
+     "n": 10,
+     "title": "سورة الصافات — القارئ محمد أيوب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=o1EtPkKaDaU"
+    }
+   ]
+  },
+  {
+   "id": "quran-dawood-short",
+   "title": "قصار السور مع داوود — قناة داوود للأطفال",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/Uufkkk6D2lk/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/Uufkkk6D2lk/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Uufkkk6D2lk/hqdefault.jpg",
+   "age": "3+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "قرآن للأطفال",
+   "desc": "تحفيظ قصار السور للأطفال بالتكرار من قناة داوود للأطفال (Dawood Kids TV)، قراءة بصوت جميل مع ترديد طفل، جلسات تكرار ٣٠ دقيقة للحفظ.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "سورة الفاتحة — ٣٠ دقيقة تكرار",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Uufkkk6D2lk"
+    },
+    {
+     "n": 2,
+     "title": "سورة الفلق — ٣٠ دقيقة تكرار",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=kVoDlXwPMqc"
+    },
+    {
+     "n": 3,
+     "title": "آية الكرسي — ٣٠ دقيقة تكرار",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yKoVDkeWY2M"
+    },
+    {
+     "n": 4,
+     "title": "داوود يعلّمني سورة الفيل — ٣٠ دقيقة تكرار",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zrVLUgP9Y-s"
+    },
+    {
+     "n": 5,
+     "title": "داوود يعلّمني سورة العصر — ٣٠ دقيقة تكرار",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3Yxkk01x2Qc"
+    },
+    {
+     "n": 6,
+     "title": "داوود يعلّمني سورة الضحى",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=kucA3LdKM68"
+    },
+    {
+     "n": 7,
+     "title": "سورة القدر — ٣٠ دقيقة تكرار",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=95U9Z6rFwDU"
+    },
+    {
+     "n": 8,
+     "title": "سورة الشمس — ٣٠ دقيقة تكرار",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=nknuYqQ_FbY"
+    },
+    {
+     "n": 9,
+     "title": "سورة الفجر — ٣٠ دقيقة تكرار",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=jYPxNl_WJg4"
+    },
+    {
+     "n": 10,
+     "title": "سورة الليل — ٣٠ دقيقة تكرار",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=phRvrtVysn4"
+    },
+    {
+     "n": 11,
+     "title": "سورة عبس — ٣٠ دقيقة تكرار",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=MynQlNDz0vo"
+    },
+    {
+     "n": 12,
+     "title": "سورة الطارق — بدون تكرار",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hSg0VZP6JVM"
+    }
+   ]
+  },
+  {
+   "id": "quran-zakaria",
+   "title": "تعلّم القرآن مع زكريا — Learn with Zakaria",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/MPCvPqIeCCs/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/MPCvPqIeCCs/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/MPCvPqIeCCs/hqdefault.jpg",
+   "age": "3+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "قرآن للأطفال",
+   "desc": "سلسلة تعليم سور جزء عم للأطفال بالكرتون والتكرار من قناة تعلّم مع زكريا (Learn with Zakaria) التعليمية المعروفة.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "سورة الفاتحة مكررة ١٠ مرات مع زكريا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=MPCvPqIeCCs"
+    },
+    {
+     "n": 2,
+     "title": "تعلّم سورة الفاتحة ٠٠١",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=aHbhda9rKRY"
+    },
+    {
+     "n": 3,
+     "title": "تعلّم سورة الإخلاص ١١٢",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JZdTd5nfZyI"
+    },
+    {
+     "n": 4,
+     "title": "سورة العلق ٩٦ للأطفال",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lP8pYFBvJsc"
+    },
+    {
+     "n": 5,
+     "title": "سورة البلد ٩٠ مكررة مع زكريا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=8fcESg9WGH0"
+    },
+    {
+     "n": 6,
+     "title": "سورة الضحى ٩٣ للأطفال",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ycB6o_WxERA"
+    },
+    {
+     "n": 7,
+     "title": "من سورة العصر إلى سورة الناس",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=0hZWA4Rhoaw"
+    }
+   ]
+  },
+  {
+   "id": "quran-tahfeez",
+   "title": "تحفيظ بالتكرار والمصحف المعلّم",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/JEuaVnWmBDM/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/JEuaVnWmBDM/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/JEuaVnWmBDM/hqdefault.jpg",
+   "age": "4+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "قرآن تحفيظ للأطفال",
+   "desc": "سلاسل تحفيظ سور قصيرة للأطفال بالتكرار والتلقين: المصحف المعلّم بصوت الشيخ محمد صديق المنشاوي (أكاديمية ترتيله)، وقناة قرآني، وكوكب تون، وغيرها من قنوات التحفيظ المنتجة.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "سورة التحريم — المصحف المعلّم للأطفال (أكاديمية ترتيله)",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JEuaVnWmBDM"
+    },
+    {
+     "n": 2,
+     "title": "تحفيظ سورة الفلق بالتفسير — المصحف المعلّم",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=2ZiLWwsLlWM"
+    },
+    {
+     "n": 3,
+     "title": "سورة الماعون للأطفال — قناة قرآني",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=GcCgrT0KyAg"
+    },
+    {
+     "n": 4,
+     "title": "سورة الكوثر مكررة — رتّل مثل الشيخ أيمن سويد",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LNX6HFpfY9I"
+    },
+    {
+     "n": 5,
+     "title": "سورة الفاتحة مكررة للأطفال — كوكب تون",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=VqtXgF6-ZjU"
+    },
+    {
+     "n": 6,
+     "title": "سورة الفاتحة مكررة ٢٥ مرة — سلسلة تحفيظ الأطفال",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JInE2dB7Sf0"
+    },
+    {
+     "n": 7,
+     "title": "سورة الفاتحة للأطفال برواية ورش — أم مريم",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=BuWZYXKa4KU"
+    },
+    {
+     "n": 8,
+     "title": "سورة الفاتحة تكرار هادئ ساعة — تلاوة المنشاوي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=FUeUzjQu5J8"
+    },
+    {
+     "n": 9,
+     "title": "سورة الإخلاص — احفظ مع ياسين، تلاوة المنشاوي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ReKPgCXZZEQ"
+    },
+    {
+     "n": 10,
+     "title": "سورة الشمس — الشيخ يقرأ والطفل يردد",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=vQsmdmfiF0Q"
+    }
+   ]
+  },
+  {
+   "id": "quran-juz-amma",
+   "title": "جزء عمّ — تلاوات هادئة للأطفال",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/lYzzGsgMeUI/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/lYzzGsgMeUI/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/lYzzGsgMeUI/hqdefault.jpg",
+   "age": "4+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "قرآن جزء عمّ للأطفال",
+   "desc": "تلاوات جزء عمّ كاملة ومقسمة للأطفال للحفظ والمراجعة والاستماع الهادئ، منها المصحف المصوّر بصوت الشيخ محمود خليل الحصري وقناة احفظ معنا القرآن الكريم.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "جلسة تحفيظ جزء عمّ كامل — صُحبة يونس",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lYzzGsgMeUI"
+    },
+    {
+     "n": 2,
+     "title": "جزء عمّ كامل مصوّر بصوت الحصري",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=HXE9QNONivU"
+    },
+    {
+     "n": 3,
+     "title": "من سورة الغاشية إلى سورة الليل — احفظ معنا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xs2IMCTom4E"
+    },
+    {
+     "n": 4,
+     "title": "من سورة الزلزلة إلى سورة الناس — احفظ معنا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_-lyPXPA40o"
+    },
+    {
+     "n": 5,
+     "title": "من سورة الضحى إلى سورة البينة — احفظ معنا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=r6UD2TcKb90"
+    },
+    {
+     "n": 6,
+     "title": "سور الهمزة والفيل والمسد والناس مع لولو وكيكي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rrP-SB-tEyQ"
+    },
+    {
+     "n": 7,
+     "title": "قصار السور بالتكرار — جزء عمّ للأطفال",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=uydNy08fpXg"
+    },
+    {
+     "n": 8,
+     "title": "حفظ جزء عمّ بالتكرار — الحلقة ١٣",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hiD9m0pYzSE"
+    }
+   ]
+  },
+  {
+   "id": "quran-prophets",
+   "title": "قصص الأنبياء للأطفال",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/AuNcSZD4dK8/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/AuNcSZD4dK8/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/AuNcSZD4dK8/hqdefault.jpg",
+   "age": "5+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "قرآن قصص الأنبياء للأطفال",
+   "desc": "قصص الأنبياء عليهم السلام للأطفال بأسلوب مبسط من القرآن الكريم: آدم ونوح وإبراهيم ويوسف وموسى ويونس وزكريا وداود عليهم السلام، من سلاسل أطفال منتجة مثل Broccoli وحكاية نبي.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "قصص الأنبياء كاملة للأطفال — آدم ويوسف وموسى ونوح وعيسى ويونس",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AuNcSZD4dK8"
+    },
+    {
+     "n": 2,
+     "title": "يونس وموسى وعيسى عليهم السلام كاملة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=DG21SkNJa2Y"
+    },
+    {
+     "n": 3,
+     "title": "قصة سيدنا آدم عليه السلام — الحلقة الأولى",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=GgHUZ1Bhz74"
+    },
+    {
+     "n": 4,
+     "title": "حكاية نبي: سيدنا آدم عليه السلام — الحلقة ١",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ARrGaqIfc0A"
+    },
+    {
+     "n": 5,
+     "title": "قصص الأنبياء للأطفال: نوح — الحلقة ٣",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lrlZP_OQVzY"
+    },
+    {
+     "n": 6,
+     "title": "قصة يوسف عليه السلام كاملة للأطفال",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Ij9CjMOaTzE"
+    },
+    {
+     "n": 7,
+     "title": "قصة موسى عليه السلام كاملة للأطفال",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=IvdbIk1c-dU"
+    },
+    {
+     "n": 8,
+     "title": "قصة النبي زكريا عليه السلام للأطفال",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=cGIpDMmiKgU"
+    },
+    {
+     "n": 9,
+     "title": "كيف بنى إبراهيم وإسماعيل عليهما السلام الكعبة؟",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=b_yYFAYGCoI"
+    },
+    {
+     "n": 10,
+     "title": "قصة داود عليه السلام: الحديد والملك والخصمان — الحلقة ١٦",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=22C0P2VH9sA"
+    }
+   ]
+  },
+  {
+   "id": "quran-adhkar",
+   "title": "أذكار وأدعية أطفال",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/Z9NnZ7LRYH0/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/Z9NnZ7LRYH0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Z9NnZ7LRYH0/hqdefault.jpg",
+   "age": "3+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "قرآن أذكار وأدعية للأطفال",
+   "desc": "أذكار الصباح والمساء والأدعية اليومية للأطفال: دعاء النوم والطعام والركوب والوضوء، من قنوات أطفال منتجة معروفة: طيور الجنة وطيور بيبي وقناة يزون وبراعم القرآن.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "أذكار الصباح والمساء: الإخلاص والفلق والناس — براعم القرآن",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Z9NnZ7LRYH0"
+    },
+    {
+     "n": 2,
+     "title": "أذكار الصباح والمساء للأطفال — براعم القرآن",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=pyJ1nDj9Jg8"
+    },
+    {
+     "n": 3,
+     "title": "تعليم الأطفال الأذكار: دعاء الصباح — قناة يزون",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=uEkFE4mVtx8"
+    },
+    {
+     "n": 4,
+     "title": "دعاء تناول الطعام قبل الأكل وبعده — قناة يزون",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=vdQnWiMfUig"
+    },
+    {
+     "n": 5,
+     "title": "دعاء قبل الطعام وبعده — سند مقداد، طيور الجنة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=IHgWgIj79iI"
+    },
+    {
+     "n": 6,
+     "title": "دعاء النوم — سند مقداد، طيور الجنة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=a4dMjhQhbLo"
+    },
+    {
+     "n": 7,
+     "title": "دعاء الركوب — سند مقداد، طيور بيبي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AOFklEMKOl8"
+    },
+    {
+     "n": 8,
+     "title": "دعاء الخلاء — سند مقداد، طيور بيبي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=qVruaNJ8GXU"
+    },
+    {
+     "n": 9,
+     "title": "الأذكار ١: أول يومنا — مغامرات ليلى",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=8KSaxCciP2Q"
+    },
+    {
+     "n": 10,
+     "title": "شاكر والببغاء الشاطر: القرآن الكريم — طيور الجنة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=asOXjoTUxmQ"
+    }
+   ]
+  },
+  {
+   "id": "quran-seera",
+   "title": "سيرة نبوية مبسطة للأطفال",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/POQMnZwTlz8/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/POQMnZwTlz8/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/POQMnZwTlz8/hqdefault.jpg",
+   "age": "5+",
+   "dubbed": true,
+   "status": "مكتمل",
+   "year": "",
+   "genre": "قرآن سيرة نبوية للأطفال",
+   "desc": "السيرة النبوية مبسطة للأطفال: مولد النبي ﷺ وطفولته وبداية الوحي في غار حراء والهجرة إلى الحبشة والمدينة وعام الحزن، من سلاسل سيرة أطفال موثقة المصادر.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "حكاية خاتم الأنبياء محمد ﷺ: من مولده إلى أول وحي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=POQMnZwTlz8"
+    },
+    {
+     "n": 2,
+     "title": "مولد النبي ﷺ — السيرة للأطفال، الحلقة ١٤",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=D9UOOEDoJp0"
+    },
+    {
+     "n": 3,
+     "title": "استبشار جد النبي ﷺ بمولده — الحلقة ١٥",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=sw6vv1fO8EY"
+    },
+    {
+     "n": 4,
+     "title": "محمد ﷺ ج١: النسب والمولد والطفولة — الحلقة ٢٢",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=EDgY4ix70O8"
+    },
+    {
+     "n": 5,
+     "title": "ماذا حدث للنبي ﷺ في غار حراء؟ بداية الوحي — الحلقة ٥",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yWcu_WMdtsk"
+    },
+    {
+     "n": 6,
+     "title": "قصة النبي ﷺ: الهجرة — الحلقة ٤",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=D0hasRgJzfk"
+    },
+    {
+     "n": 7,
+     "title": "الهجرة إلى المدينة — السيرة للأطفال، حلقة ٩",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=EgnfN-pwxV8"
+    },
+    {
+     "n": 8,
+     "title": "بداية الوحي — السيرة النبوية للأطفال ١",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yrULE00uemA"
+    },
+    {
+     "n": 9,
+     "title": "هجرة المسلمين إلى الحبشة وقصة النجاشي — الحلقة ٩",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=a1zPDEIFLaI"
+    },
+    {
+     "n": 10,
+     "title": "السيرة النبوية للأطفال: عام الحزن — الحلقة ١٧",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ujmBtpFO_ns"
+    }
+   ]
+  },
+  {
+   "id": "edu-siraj-letters",
+   "title": "سراج — الحروف العربية",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/jEcS7xBIFQ4/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/jEcS7xBIFQ4/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/jEcS7xBIFQ4/hqdefault.jpg",
+   "age": "3+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "تعليم الحروف العربية",
+   "desc": "حلقات سراج من مبادرة مؤسسة قطر لتعليم الحروف العربية بالفصحى للأطفال.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الحلقة الأولى: حرف الهمزة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=jEcS7xBIFQ4"
+    },
+    {
+     "n": 2,
+     "title": "الحلقة الثانية: حرف الباء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Hbm65r3woo0"
+    },
+    {
+     "n": 3,
+     "title": "الحلقة الثالثة: حرف التاء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=XwtJJCSP2jI"
+    },
+    {
+     "n": 4,
+     "title": "الحلقة السادسة: حرف الحاء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yZ9_F1hMFqI"
+    },
+    {
+     "n": 5,
+     "title": "الحلقة السابعة: حرف الخاء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=XQgpb8Q6Qh0"
+    },
+    {
+     "n": 6,
+     "title": "الحلقة الثامنة: حرف الدال",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=W0heFKsvp-g"
+    },
+    {
+     "n": 7,
+     "title": "الحلقة التاسعة: حرف الذال",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=WtdiENxmxPM"
+    },
+    {
+     "n": 8,
+     "title": "الحلقة العاشرة: حرف الراء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=U5pjhJj5WTk"
+    },
+    {
+     "n": 9,
+     "title": "الحلقة الحادية عشر: حرف الزاي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xVAaqwaBPxQ"
+    },
+    {
+     "n": 10,
+     "title": "الحلقة الثانية عشر: حرف السين",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=TkIuo9eA6fw"
+    }
+   ]
+  },
+  {
+   "id": "edu-zad-writing",
+   "title": "تعلم مع سراج — كتابة وقراءة الحروف",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/Q3Qz3RpIk0g/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/Q3Qz3RpIk0g/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Q3Qz3RpIk0g/hqdefault.jpg",
+   "age": "4+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "تعليم القراءة والكتابة",
+   "desc": "دروس كتابة وقراءة الحروف العربية من قناة زاد الحروف المنتجة.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "كتابة حرف الجيم",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Q3Qz3RpIk0g"
+    },
+    {
+     "n": 2,
+     "title": "كتابة حرف الحاء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=htG2Cew-MN0"
+    },
+    {
+     "n": 3,
+     "title": "كتابة حرف الزاي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=W9DGGDfg_X0"
+    },
+    {
+     "n": 4,
+     "title": "كتابة حرف السين",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UK0ZZBzuMZk"
+    },
+    {
+     "n": 5,
+     "title": "كتابة حرف العين",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=qq20RdN0XCs"
+    },
+    {
+     "n": 6,
+     "title": "كتابة حرف الفاء",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=qtGfHwZ7TMc"
+    },
+    {
+     "n": 7,
+     "title": "كتابة حرف الكاف",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=bkhrAmbUXYw"
+    },
+    {
+     "n": 8,
+     "title": "كتابة حرف الميم",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xeF6Zvun84M"
+    },
+    {
+     "n": 9,
+     "title": "كتابة حرف النون",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=aWMR8QkYCyU"
+    },
+    {
+     "n": 10,
+     "title": "قراءة حرف الميم مع المد الطويل: ما مو مي",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=7MtXyPiOFtk"
+    }
+   ]
+  },
+  {
+   "id": "edu-numbers-colors",
+   "title": "الأرقام والألوان والأشكال",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/2xgyEC9WCA4/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/2xgyEC9WCA4/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/2xgyEC9WCA4/hqdefault.jpg",
+   "age": "3+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "تعليم الأرقام والألوان والأشكال",
+   "desc": "أغانٍ ودروس عربية في الأرقام والألوان والأشكال من تعلم مع زكريا وآدم ومشمش.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "تعلم الأرقام من 1 إلى 20 بالعربية — زكريا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=2xgyEC9WCA4"
+    },
+    {
+     "n": 2,
+     "title": "أنشودة الأرقام العربية — زكريا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ehEoHHcgp5E"
+    },
+    {
+     "n": 3,
+     "title": "تعلم الألوان بالعربية — زكريا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rxqzUKWYykM"
+    },
+    {
+     "n": 4,
+     "title": "تعلم الأشكال — زكريا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=RXs_lCpaACg"
+    },
+    {
+     "n": 5,
+     "title": "تعلم الأشكال الهندسية بالعربية — زكريا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=X5e26QxffEA"
+    },
+    {
+     "n": 6,
+     "title": "الحروف العربية كاريوكي — آدم ومشمش",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=WTunFyTlDiA"
+    },
+    {
+     "n": 7,
+     "title": "أساسيات العربية: حروف وأرقام وألوان وأشكال — آدم ومشمش",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=n0bnMUKYLqg"
+    },
+    {
+     "n": 8,
+     "title": "تعلم الألوان وأغانٍ تعليمية — آدم ومشمش",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=RMTnNyVb_3g"
+    }
+   ]
+  },
+  {
+   "id": "edu-science-ar",
+   "title": "علوم بسيطة بالعربية",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/BjZOz356xmU/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/BjZOz356xmU/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/BjZOz356xmU/hqdefault.jpg",
+   "age": "5+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "تعليم العلوم",
+   "desc": "تجارب وأسئلة علمية مبسطة بالعربية من قناة ماجد «فطين» وسراج الموسم الخامس.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "فطين: آلة فطين ودانه الموسيقية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=BjZOz356xmU"
+    },
+    {
+     "n": 2,
+     "title": "فطين: التلسكوب",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=diThWfM1_6s"
+    },
+    {
+     "n": 3,
+     "title": "سراج: مشروع البركان",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=h7UL_dTT0W0"
+    },
+    {
+     "n": 4,
+     "title": "سراج: الحشرة المضيئة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gSTESon1Nkc"
+    },
+    {
+     "n": 5,
+     "title": "سراج: رحلة إلى البر",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PDjnoyxfV6E"
+    },
+    {
+     "n": 6,
+     "title": "سراج: النظارة العجيبة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=EKBRohE6TWU"
+    }
+   ]
+  },
+  {
+   "id": "edu-space",
+   "title": "الفضاء والكواكب",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/w36yxLgwUOc/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/w36yxLgwUOc/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/w36yxLgwUOc/hqdefault.jpg",
+   "age": "6+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "تعليم الفضاء",
+   "desc": "فيديوهات فضاء وكواكب بالإنجليزية من قنوات منتجة رسمية: Peekaboo Kidz وSmile and Learn وSciShow Kids.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "المجموعة الشمسية — Dr. Binocs",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=w36yxLgwUOc"
+    },
+    {
+     "n": 2,
+     "title": "كل شيء عن المجموعة الشمسية — Dr. Binocs",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ErUZVWUP0c4"
+    },
+    {
+     "n": 3,
+     "title": "الكواكب 101 — Dr. Binocs",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mRzasmJ_RmU"
+    },
+    {
+     "n": 4,
+     "title": "ماذا لو خرجت الأرض من المجموعة الشمسية؟",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=qRpzThjgQeQ"
+    },
+    {
+     "n": 5,
+     "title": "ماذا لو سقطت في كوكب المشتري؟",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NIn9IQwnuvA"
+    },
+    {
+     "n": 6,
+     "title": "ما هو الثقب الدودي؟ — Dr. Binocs",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=aTQUrggPpqI"
+    },
+    {
+     "n": 7,
+     "title": "المجموعة الشمسية ثلاثية الأبعاد — Smile and Learn",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=sVPK_u_Dvig"
+    },
+    {
+     "n": 8,
+     "title": "لماذا تطفو الأشياء في الفضاء؟ — SciShow Kids",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=dh5wGSLw1p4"
+    }
+   ]
+  },
+  {
+   "id": "edu-geography",
+   "title": "جغرافيا وكوكب الأرض",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/-84U1EsZCbY/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/-84U1EsZCbY/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/-84U1EsZCbY/hqdefault.jpg",
+   "age": "6+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "تعليم الجغرافيا",
+   "desc": "قارات ومحيطات وكوكب الأرض بالإنجليزية من Peekaboo Kidz وSmile and Learn وNat Geo Kids الرسمية.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "القارات السبع في العالم — Dr. Binocs",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-84U1EsZCbY"
+    },
+    {
+     "n": 2,
+     "title": "أفضل الجغرافيا مع Dr. Binocs",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NVLv52rE4ug"
+    },
+    {
+     "n": 3,
+     "title": "القارات والمحيطات للأطفال — Smile and Learn",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UxUPAKyNmjI"
+    },
+    {
+     "n": 4,
+     "title": "المحيطات للأطفال — Smile and Learn",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zGtemTLAjCw"
+    },
+    {
+     "n": 5,
+     "title": "كوكب الأرض: كل ما يجب معرفته — Smile and Learn",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=CXkC8BdQmp0"
+    },
+    {
+     "n": 6,
+     "title": "صغار الحيوانات في أستراليا — Nat Geo Kids",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AYa93m-LH4c"
+    },
+    {
+     "n": 7,
+     "title": "أشياء تريد معرفتها: حيوانات وفضاء — Nat Geo Kids",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Mbxq29__WAU"
+    }
+   ]
+  },
+  {
+   "id": "edu-history",
+   "title": "تاريخ مبسط للأطفال",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/pvRl-bK74H0/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/pvRl-bK74H0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/pvRl-bK74H0/hqdefault.jpg",
+   "age": "6+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "تعليم التاريخ",
+   "desc": "تاريخ مصر القديمة مبسطاً: مسلسل يحيى وكنوز العربي، وفيديوهات Peekaboo Kidz بالإنجليزية عن الأهرام والمومياوات.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "يحيى وكنوز: ظهور مازن للملك رمسيس الثالث",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=pvRl-bK74H0"
+    },
+    {
+     "n": 2,
+     "title": "يحيى وكنوز: مازن أمام مهمة خطيرة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Dp6p9CpNCw4"
+    },
+    {
+     "n": 3,
+     "title": "يحيى وكنوز: مواجهة بين يحيى وأعداء الملك",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=kUBoHPdiQCs"
+    },
+    {
+     "n": 4,
+     "title": "فيلم يحيى وكنوز — الجزء الأول كامل",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=osPSFQwDguY"
+    },
+    {
+     "n": 5,
+     "title": "يحيى وكنوز: 10 حلقات متواصلة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=avvIlmqYuYc"
+    },
+    {
+     "n": 6,
+     "title": "التحنيط ومصر القديمة — Dr. Binocs",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Y_RMjmMtjOY"
+    },
+    {
+     "n": 7,
+     "title": "كيف بُني الهرم الأكبر في الجيزة؟ — Dr. Binocs",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=qOlnIF6z2mA"
+    },
+    {
+     "n": 8,
+     "title": "أفضل الاختراعات للأطفال — Dr. Binocs",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Yr88rbWb-7E"
+    }
+   ]
+  },
+  {
+   "id": "edu-english",
+   "title": "إنجليزية للأطفال",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/Oaw-d3r_gIc/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/Oaw-d3r_gIc/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Oaw-d3r_gIc/hqdefault.jpg",
+   "age": "4+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "تعليم الإنجليزية",
+   "desc": "قصص وأغانٍ بالإنجليزية من المجلس الثقافي البريطاني LearnEnglish Kids وSuper Simple Songs الرسمية.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "Goldilocks and the Three Bears — British Council",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Oaw-d3r_gIc"
+    },
+    {
+     "n": 2,
+     "title": "Little Red Riding Hood — British Council",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=GbzMC6qAzVU"
+    },
+    {
+     "n": 3,
+     "title": "Jack and the Beanstalk — British Council",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rKB1_wBueFM"
+    },
+    {
+     "n": 4,
+     "title": "I Like to Draw: أغنية الألوان والأشكال — Super Simple",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AlB6ZNqykXU"
+    },
+    {
+     "n": 5,
+     "title": "ABC وأرقام وألوان وأشكال — Super Simple",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=VVKbiKauuBU"
+    },
+    {
+     "n": 6,
+     "title": "Seven Steps: أغنية عدّ — Super Simple",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=kz_EQSfFx0g"
+    },
+    {
+     "n": 7,
+     "title": "The Shape Song #1 — Super Simple",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=TJhfl5vdxp4"
+    },
+    {
+     "n": 8,
+     "title": "The Shape Song #2 — Super Simple",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=03pyY9C2Pm8"
+    },
+    {
+     "n": 9,
+     "title": "Shapes I See at the Beach — Super Simple",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hDqWTltrGJ8"
+    }
+   ]
+  },
+  {
+   "id": "edu-body-nature",
+   "title": "جسم الإنسان والطبيعة",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/Vnj9Ay6xmOk/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/Vnj9Ay6xmOk/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Vnj9Ay6xmOk/hqdefault.jpg",
+   "age": "6+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "تعليم جسم الإنسان والطبيعة",
+   "desc": "كيف يعمل الجسم والطبيعة من حولنا، بالإنجليزية من Peekaboo Kidz — The Dr. Binocs Show.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "كيف تنمو عضلاتك؟",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Vnj9Ay6xmOk"
+    },
+    {
+     "n": 2,
+     "title": "كيف يعمل أنفك؟",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=V9CpmgTPhu8"
+    },
+    {
+     "n": 3,
+     "title": "لماذا نرمش؟",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gfKp1z4sCIE"
+    },
+    {
+     "n": 4,
+     "title": "لماذا نحلم؟",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=09TRoxgVPjs"
+    },
+    {
+     "n": 5,
+     "title": "لماذا نشعر بالحكة؟",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Mdc0d2b_sYk"
+    },
+    {
+     "n": 6,
+     "title": "لماذا نحتاج المخاط؟",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_UdwGzUaLOE"
+    },
+    {
+     "n": 7,
+     "title": "هل الخضروات صحية حقاً؟",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gV9386Jv21c"
+    },
+    {
+     "n": 8,
+     "title": "ما هي طبقة الأوزون؟",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ckULkfv3Hb0"
+    },
+    {
+     "n": 9,
+     "title": "حيوانات بقدرات خارقة!",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZeJ9rcP4g8w"
+    }
+   ]
+  },
+  {
+   "id": "edu-ahlan-simsim",
+   "title": "أهلاً سمسم — مهارات ومفردات",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/V740uzOG2Xc/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/V740uzOG2Xc/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/V740uzOG2Xc/hqdefault.jpg",
+   "age": "3+",
+   "dubbed": true,
+   "status": "مستمر",
+   "year": "",
+   "genre": "تعليم المهارات والمفردات",
+   "desc": "حلقات أهلاً سمسم من Sesame Workshop لتعليم المفردات والمهارات الاجتماعية بالعربية.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "الموسم 7 الحلقة 22: الطائرة الورقية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=V740uzOG2Xc"
+    },
+    {
+     "n": 2,
+     "title": "الموسم 11 الحلقة 18: بسمة وجاد يبحثان عن هدية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AVW8lnA-T8k"
+    },
+    {
+     "n": 3,
+     "title": "الموسم 12 الحلقة 16: بسمة تصفّر",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=sD7yJxZNZPg"
+    },
+    {
+     "n": 4,
+     "title": "الموسم الخامس الحلقة 7: مفاجأة بسمة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=iDlrDmyszyY"
+    },
+    {
+     "n": 5,
+     "title": "الموسم الثامن الحلقة 20: الفريق المفضل",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=2THnVRpqbQw"
+    },
+    {
+     "n": 6,
+     "title": "الموسم 11 الحلقة 21: جاد يزور النجوم",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ByvcWYED3M0"
+    }
+   ]
+  },
+  {
+   "id": "natgeo-ar-animals",
+   "title": "ناشيونال جيوغرافيك بالعربية: حيوانات وطبيعة",
+   "lang": "ar",
+   "poster": "https://i.ytimg.com/vi/-7Tbb2FsZIg/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/-7Tbb2FsZIg/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/-7Tbb2FsZIg/hqdefault.jpg",
+   "age": "8+",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "ناشيونال جيوغرافيك — حيوانات وطبيعة بالعربية",
+   "desc": "مقاطع عربية مختارة بعناية من قناة ناشونال جيوغرافيك أبوظبي الرسمية (قناة عامة، لا توجد قناة Nat Geo Kids عربية رسمية على يوتيوب): صغار الحيوانات والأفيال وإنقاذ الحياة البحرية. مناسبة للأكبر سناً وبمرافقة الأهل.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "قصّة صغيرة الأسد | أمومة الحيوانات",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-7Tbb2FsZIg"
+    },
+    {
+     "n": 2,
+     "title": "قصّة صغيرة الشامبانزي | أمومة الحيوانات",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4FW0RIUu4oU"
+    },
+    {
+     "n": 3,
+     "title": "الفيل الصحراوي | أسرار الفيلة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=P8OntYzS5Ps"
+    },
+    {
+     "n": 4,
+     "title": "أبطال الغابة: عملية إنقاذ الفيل",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=cYdbPr0WLlY"
+    },
+    {
+     "n": 5,
+     "title": "الحلقة الكاملة | على أفق المحيط: إنقاذ السلاحف البحرية",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_tqTfgpmojM"
+    },
+    {
+     "n": 6,
+     "title": "الناجون من الجبال | أسرار آسيا البرية والباندا",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=5JV5KhjjuPo"
+    },
+    {
+     "n": 7,
+     "title": "مواجهات غير عاديّة | حيوانات باتت جامحة",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yxWJSBm1ujQ"
+    }
+   ]
+  },
+  {
+   "id": "natgeo-super-animals",
+   "title": "حيوانات خارقة وأسماء غريبة | Nat Geo Kids",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/OFLJN2J0-l8/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/OFLJN2J0-l8/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/OFLJN2J0-l8/hqdefault.jpg",
+   "age": "6+",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "ناشيونال جيوغرافيك — حيوانات مدهشة",
+   "desc": "حلقات كاملة من قناة Nat Geo Kids الرسمية: قدرات خارقة للحيوانات وأسماء غريبة مضحكة وتمويه مدهش في الطبيعة.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "Craziest Animal Illusions | You're Called What?!",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=OFLJN2J0-l8"
+    },
+    {
+     "n": 2,
+     "title": "Animal Royal Rumble | You're Called What?!",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=pgV8RMnLIAM"
+    },
+    {
+     "n": 3,
+     "title": "Strange Noses and Silly Animal Names | You're Called What?!",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=RtY1z8-qGYE"
+    },
+    {
+     "n": 4,
+     "title": "Weirdest Animal Names Around the World! | You're Called What?!",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=kww3PwoWtMs"
+    },
+    {
+     "n": 5,
+     "title": "Super Animals: Amazing Aussies",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=qHCyl87TssA"
+    },
+    {
+     "n": 6,
+     "title": "Super Strange Animals: Quirky Critters",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=nmh5ot2F6gM"
+    },
+    {
+     "n": 7,
+     "title": "Super Animals: Animal Einsteins",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=eEMR78v9Dqc"
+    },
+    {
+     "n": 8,
+     "title": "Super Animals: Jaguar Jungle Superpowers",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Xytw4wAWDMg"
+    },
+    {
+     "n": 9,
+     "title": "Super Animals: Massive Marvels",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=w0ZyrCIfvpY"
+    },
+    {
+     "n": 10,
+     "title": "Super Animals: Ultimate Defenders",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hebygPfaaTs"
+    }
+   ]
+  },
+  {
+   "id": "natgeo-oceans",
+   "title": "بحار ومحيطات | Nat Geo Kids",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/-Qd4-YxTfZI/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/-Qd4-YxTfZI/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/-Qd4-YxTfZI/hqdefault.jpg",
+   "age": "6+",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "ناشيونال جيوغرافيك — بحار ومحيطات",
+   "desc": "مغامرات بحرية من Nat Geo Kids الرسمية: سلاحف وحيتان وشعاب مرجانية وأسماك قرش، حلقات كاملة ومجموعات طويلة.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "World Ocean Adventures! Full Episode Compilation",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-Qd4-YxTfZI"
+    },
+    {
+     "n": 2,
+     "title": "Underwater Animal Adventures! America's National Parks",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=7CghDWUJRI0"
+    },
+    {
+     "n": 3,
+     "title": "Scuba Diving with Sam! What Sam Sees Compilation",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_9YzkKvn1CQ"
+    },
+    {
+     "n": 4,
+     "title": "Animals on the Shore | Inside the Enchanted Waterways: Coasts",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=J_kj9kDSjqg"
+    },
+    {
+     "n": 5,
+     "title": "Sharks! Weird But True! Full Episode",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=moIrGJh56Sg"
+    },
+    {
+     "n": 6,
+     "title": "Chasing Giants: Sea Turtles | Out There with Jack Randall",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AYspGfGCXtM"
+    },
+    {
+     "n": 7,
+     "title": "Giant Sharks Rule These Waters! SHARKFEST Full Episode",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lnB4Plxl_ps"
+    },
+    {
+     "n": 8,
+     "title": "Mystery of the Sharks in the Bermuda Triangle | SHARKFEST",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=N_7uBiy3yl8"
+    }
+   ]
+  },
+  {
+   "id": "natgeo-baby-nature",
+   "title": "صغار الحيوانات والطبيعة | Nat Geo Kids",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/aAHGKja5w5Q/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/aAHGKja5w5Q/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/aAHGKja5w5Q/hqdefault.jpg",
+   "age": "5+",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "ناشيونال جيوغرافيك — صغار الحيوانات وطبيعة هادئة",
+   "desc": "صغار حيوانات وحقائق ممتعة وطبيعة هادئة من Nat Geo Kids الرسمية، مع رحلات جاك راندال في أستراليا.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "Relax with Baby Animals | America's National Parks",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=aAHGKja5w5Q"
+    },
+    {
+     "n": 2,
+     "title": "Relax with Cute Animals | Incredible Animal Journeys",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=onIk8sYYbXQ"
+    },
+    {
+     "n": 3,
+     "title": "Animal Photoshoot: Monkeys, Big Cats | Photo Ark",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=QEq76xdySbc"
+    },
+    {
+     "n": 4,
+     "title": "Every Whoa Factor Episode | Fun Animal Facts Compilation",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=WY-Ozrq29VY"
+    },
+    {
+     "n": 5,
+     "title": "Grizzly vs. Panda vs. Polar Bear! Whoa Factor",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=6Eyz9qUAYRg"
+    },
+    {
+     "n": 6,
+     "title": "Octopus Showdown | Whoa Factor",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=YBGPMztHR4Y"
+    },
+    {
+     "n": 7,
+     "title": "The Kangaroo Mob | Out There with Jack Randall",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=sTw-delHb2k"
+    },
+    {
+     "n": 8,
+     "title": "Out There with Jack Randall Full Episodes Compilation",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rgzrGdjHeVY"
+    }
+   ]
+  },
+  {
+   "id": "natgeo-weird-science",
+   "title": "غريب لكنه حقيقي: علوم وطبيعة | Nat Geo Kids",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/S6qwdfQ7-ek/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/S6qwdfQ7-ek/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/S6qwdfQ7-ek/hqdefault.jpg",
+   "age": "7+",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "ناشيونال جيوغرافيك — علوم وطبيعة للأطفال",
+   "desc": "علوم ممتعة مع تشارلي وكيربي من Nat Geo Kids الرسمية: حشرات وعواصف وأشجار وحقائق غريبة عن الحيوانات والأرض.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "Buggin' Out | Weird But True! Full Episode",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=S6qwdfQ7-ek"
+    },
+    {
+     "n": 2,
+     "title": "Storm Chasers | Weird But True! Full Episode",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=5BuDAY-L7mE"
+    },
+    {
+     "n": 3,
+     "title": "Weird But True! Season 1 Full Episodes Compilation",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=g-DTQ2YTTZY"
+    },
+    {
+     "n": 4,
+     "title": "Weird But True! Shorts Compilation: Funny Animals",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=SHQ6NwxUMC4"
+    },
+    {
+     "n": 5,
+     "title": "Tree Clones | Nature Boom Time",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=P22BZXXquJ4"
+    }
+   ]
+  },
+  {
+   "id": "natgeo-animal-friends",
+   "title": "أصدقاء الحيوانات | Nat Geo Kids",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/mYOg-ocGXj0/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/mYOg-ocGXj0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/mYOg-ocGXj0/hqdefault.jpg",
+   "age": "5+",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "ناشيونال جيوغرافيك — صداقات حيوانية لطيفة",
+   "desc": "قصص دافئة عن صداقات غير متوقعة بين حيوانات مختلفة من Nat Geo Kids الرسمية، حلقات كاملة.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "Unlikely Animal Friends: Cheetah Cub, Puppy Love",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mYOg-ocGXj0"
+    },
+    {
+     "n": 2,
+     "title": "Unlikely Animal Friends: Zany Zoo Duos",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AOSjUmwVFt4"
+    },
+    {
+     "n": 3,
+     "title": "Unlikely Animal Friends: Love at First Sight",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hjNfhuTIfSQ"
+    },
+    {
+     "n": 4,
+     "title": "Unlikely Animal Friends: Barnyard Buddies",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=k8mU_Zhc7AQ"
+    },
+    {
+     "n": 5,
+     "title": "Unlikely Animal Friends: The Fox and the Hound",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=I2kcGFsH0aI"
+    },
+    {
+     "n": 6,
+     "title": "Unlikely Animal Friends: Cat Best Friends",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JbtV2c46v8A"
+    },
+    {
+     "n": 7,
+     "title": "Unlikely Animal Friends: Furry Friends",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=iMIbSUclvss"
+    }
+   ]
+  },
+  {
+   "id": "bbc-earth-kids-animals",
+   "title": "حيوانات وطبيعة | BBC Earth Kids",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/bjRpNYq8Ts0/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/bjRpNYq8Ts0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/bjRpNYq8Ts0/hqdefault.jpg",
+   "age": "5+",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "ناشيونال جيوغرافيك — حيوانات وطبيعة مشابهة",
+   "desc": "من قناة BBC Earth Kids الرسمية المشابهة في المجال: صغار الأسود والنمور وحقائق سريعة عن الغوريلا والبطاريق والحيتان والأخطبوط.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "Exploring the Adorable World of Baby Animals",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=bjRpNYq8Ts0"
+    },
+    {
+     "n": 2,
+     "title": "Little Lions Play Hide And Seek | Little Big Cat",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Zgc5MuKO1ys"
+    },
+    {
+     "n": 3,
+     "title": "Curious Lion Cub Falls In The Water! | Little Big Cat",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3zkEG40pKBs"
+    },
+    {
+     "n": 4,
+     "title": "Handraising Newborn Twin Tiger Cubs",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=oXIZS7Cna9Q"
+    },
+    {
+     "n": 5,
+     "title": "A Day In The Life Of Serengeti Animals",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NQOD8oBfZjs"
+    },
+    {
+     "n": 6,
+     "title": "Gorillas are HIGHLY Intelligent! | Wild Bites",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Kren4c_a3gc"
+    },
+    {
+     "n": 7,
+     "title": "Penguins Go MONTHS Without Feeding! | Wild Bites",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=QGlAtxe3GAA"
+    },
+    {
+     "n": 8,
+     "title": "A Blue Whale's Tongue Weighs More Than An Elephant! | Wild Bites",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mdCa20EKTcY"
+    },
+    {
+     "n": 9,
+     "title": "Octopuses HAVE 3 Hearts and Blue Blood! | Wild Bites",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=vckaanafytg"
+    }
+   ]
+  },
+  {
+   "id": "animal-planet-cute",
+   "title": "صغار لطيفة | Animal Planet",
+   "lang": "en",
+   "poster": "https://i.ytimg.com/vi/3ZKZsWmLO20/hqdefault.jpg",
+   "backdrop": "https://i.ytimg.com/vi/3ZKZsWmLO20/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/3ZKZsWmLO20/hqdefault.jpg",
+   "age": "4+",
+   "dubbed": false,
+   "status": "مستمر",
+   "year": "",
+   "genre": "ناشيونال جيوغرافيك — صغار حيوانات مشابهة",
+   "desc": "من قناة Animal Planet الرسمية المشابهة في المجال: جراء وقطط صغيرة وحيوانات رضيعة في حلقات Too Cute! ولحظات لطيفة.",
+   "episodes": [
+    {
+     "n": 1,
+     "title": "The Cutest Baby Animal Moments | Too Cute!",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3ZKZsWmLO20"
+    },
+    {
+     "n": 2,
+     "title": "Bullmastiff, Jack Russell and Portuguese Water Dog Puppies | Too Cute! Full Episode",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=TmKEWrSYyQg"
+    },
+    {
+     "n": 3,
+     "title": "Labrador, Shih Tzu and Golden Retriever Puppies | Too Cute! Full Episode",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=cKgVCF0tlPI"
+    },
+    {
+     "n": 4,
+     "title": "The Best Of Curious, Cuddly Kittens And Puppies! | Too Cute!",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LrCbAByyNOc"
+    },
+    {
+     "n": 5,
+     "title": "Growing Up Golden: Golden Retriever Puppies | Too Cute!",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=bpaSRPyopbw"
+    },
+    {
+     "n": 6,
+     "title": "Puppy and Kitten Playtime | Too Cute!",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hIewRsnMZbI"
+    },
+    {
+     "n": 7,
+     "title": "Robert Irwin's Cutest Moments with Cute Animals | Animal Planet",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=01Z16_f3kvU"
+    },
+    {
+     "n": 8,
+     "title": "8 Hours of Cuteness Overload! | Too Cute!",
+     "duration": "",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=R9fAM_WfzdI"
     }
    ]
   }
