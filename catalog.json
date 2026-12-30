@@ -1,5 +1,5 @@
 {
- "version": 103,
+ "version": 104,
  "series": [
   {
    "id": "beyblade-x-ar",
@@ -3191,6 +3191,13 @@
      "duration": "جديد",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=YB5hYC4GYOo"
+    },
+    {
+     "n": 244,
+     "title": "BEYBLADE METAL FUSION | Ep.44 Entrusted Emotions",
+     "duration": "جديد",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yBWZP1XJCyU"
     }
    ]
   },
