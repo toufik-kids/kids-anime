@@ -1,5 +1,5 @@
 {
- "version": 104,
+ "version": 105,
  "series": [
   {
    "id": "beyblade-x-ar",
@@ -3198,6 +3198,13 @@
      "duration": "جديد",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=yBWZP1XJCyU"
+    },
+    {
+     "n": 245,
+     "title": "BEYBLADE METAL MASTERS | Ep.41 The Final Countdown",
+     "duration": "جديد",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PTchAjGgOxM"
     }
    ]
   },
